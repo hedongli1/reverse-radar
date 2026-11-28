@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T10:48:43.851Z",
-  "date": "2026-11-27",
+  "updatedAt": "2026-11-28T10:15:22.355Z",
+  "date": "2026-11-28",
   "legs": {
     "binary": {
       "key": "binary",
@@ -14,9 +14,9 @@
           "fullName": "NationalSecurityAgency/ghidra",
           "url": "https://github.com/NationalSecurityAgency/ghidra",
           "description": "Ghidra is a software reverse engineering (SRE) framework",
-          "stars": 101481,
-          "forks": 11557,
-          "openIssues": 2202,
+          "stars": 101552,
+          "forks": 11572,
+          "openIssues": 2205,
           "language": "Java",
           "owner": {
             "login": "NationalSecurityAgency",
@@ -29,8 +29,8 @@
             "software-analysis"
           ],
           "createdAt": "2019-03-01T03:27:48Z",
-          "pushedAt": "2026-11-27T10:17:50Z",
-          "updatedAt": "2026-11-27T10:43:17Z",
+          "pushedAt": "2026-11-27T10:50:53Z",
+          "updatedAt": "2026-11-28T10:03:28Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -41,9 +41,9 @@
           "fullName": "WerWolv/ImHex",
           "url": "https://github.com/WerWolv/ImHex",
           "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
-          "stars": 56076,
+          "stars": 56084,
           "forks": 2651,
-          "openIssues": 420,
+          "openIssues": 417,
           "language": "C++",
           "owner": {
             "login": "WerWolv",
@@ -73,8 +73,8 @@
             "windows"
           ],
           "createdAt": "2020-11-10T14:27:00Z",
-          "pushedAt": "2026-11-27T00:31:23Z",
-          "updatedAt": "2026-11-27T09:24:08Z",
+          "pushedAt": "2026-11-28T01:28:57Z",
+          "updatedAt": "2026-11-28T09:38:19Z",
           "license": "GPL-2.0",
           "archived": false,
           "_verified": true
@@ -85,9 +85,9 @@
           "fullName": "skylot/jadx",
           "url": "https://github.com/skylot/jadx",
           "description": "Dex to Java decompiler",
-          "stars": 52051,
-          "forks": 5980,
-          "openIssues": 472,
+          "stars": 52073,
+          "forks": 5979,
+          "openIssues": 473,
           "language": "Java",
           "owner": {
             "login": "skylot",
@@ -102,7 +102,7 @@
           ],
           "createdAt": "2013-03-18T17:08:21Z",
           "pushedAt": "2026-11-25T22:02:06Z",
-          "updatedAt": "2026-11-27T10:40:45Z",
+          "updatedAt": "2026-11-28T10:08:52Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -113,7 +113,7 @@
           "fullName": "x64dbg/x64dbg",
           "url": "https://github.com/x64dbg/x64dbg",
           "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
-          "stars": 50406,
+          "stars": 50411,
           "forks": 2966,
           "openIssues": 575,
           "language": "C++",
@@ -146,7 +146,7 @@
           ],
           "createdAt": "2015-04-11T20:48:23Z",
           "pushedAt": "2026-11-22T15:39:51Z",
-          "updatedAt": "2026-11-26T20:25:55Z",
+          "updatedAt": "2026-11-28T09:47:06Z",
           "license": "NOASSERTION",
           "archived": false,
           "_verified": true
@@ -157,8 +157,8 @@
           "fullName": "zhaoxuya520/reverse-skill",
           "url": "https://github.com/zhaoxuya520/reverse-skill",
           "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
-          "stars": 45324,
-          "forks": 6783,
+          "stars": 45354,
+          "forks": 6786,
           "openIssues": 61,
           "language": "PowerShell",
           "owner": {
@@ -169,7 +169,7 @@
           "topics": [],
           "createdAt": "2026-05-13T14:37:57Z",
           "pushedAt": "2026-11-14T13:59:55Z",
-          "updatedAt": "2026-11-27T09:58:55Z",
+          "updatedAt": "2026-11-28T10:06:21Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -180,7 +180,7 @@
           "fullName": "iBotPeaches/Apktool",
           "url": "https://github.com/iBotPeaches/Apktool",
           "description": "A tool for reverse engineering Android apk files",
-          "stars": 27392,
+          "stars": 27400,
           "forks": 4275,
           "openIssues": 78,
           "language": "Java",
@@ -199,7 +199,7 @@
           ],
           "createdAt": "2012-03-19T17:46:53Z",
           "pushedAt": "2026-11-23T09:04:23Z",
-          "updatedAt": "2026-11-27T10:42:19Z",
+          "updatedAt": "2026-11-28T06:01:00Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -210,9 +210,9 @@
           "fullName": "icsharpcode/ILSpy",
           "url": "https://github.com/icsharpcode/ILSpy",
           "description": ".NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!",
-          "stars": 27190,
-          "forks": 3851,
-          "openIssues": 161,
+          "stars": 27198,
+          "forks": 3852,
+          "openIssues": 175,
           "language": "C#",
           "owner": {
             "login": "icsharpcode",
@@ -232,8 +232,8 @@
             "unity"
           ],
           "createdAt": "2011-02-04T11:24:20Z",
-          "pushedAt": "2026-11-27T07:05:49Z",
-          "updatedAt": "2026-11-27T08:33:12Z",
+          "pushedAt": "2026-11-28T09:52:18Z",
+          "updatedAt": "2026-11-28T08:29:30Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -244,9 +244,9 @@
           "fullName": "radareorg/radare2",
           "url": "https://github.com/radareorg/radare2",
           "description": "UNIX-like reverse engineering framework and command-line toolset",
-          "stars": 25518,
-          "forks": 3464,
-          "openIssues": 804,
+          "stars": 25524,
+          "forks": 3465,
+          "openIssues": 798,
           "language": "C",
           "owner": {
             "login": "radareorg",
@@ -266,8 +266,8 @@
             "security"
           ],
           "createdAt": "2012-07-03T07:42:26Z",
-          "pushedAt": "2026-11-27T10:23:04Z",
-          "updatedAt": "2026-11-27T05:01:12Z",
+          "pushedAt": "2026-11-28T03:56:55Z",
+          "updatedAt": "2026-11-28T09:32:21Z",
           "license": "NOASSERTION",
           "archived": false,
           "_verified": true
@@ -278,8 +278,8 @@
           "fullName": "frida/frida",
           "url": "https://github.com/frida/frida",
           "description": "Main repo for hosting release binaries",
-          "stars": 23035,
-          "forks": 2385,
+          "stars": 23043,
+          "forks": 2389,
           "openIssues": 1968,
           "language": "Meson",
           "owner": {
@@ -293,8 +293,8 @@
             "vala"
           ],
           "createdAt": "2013-04-12T22:35:05Z",
-          "pushedAt": "2026-11-26T19:06:03Z",
-          "updatedAt": "2026-11-27T08:37:07Z",
+          "pushedAt": "2026-11-27T23:00:39Z",
+          "updatedAt": "2026-11-28T10:07:37Z",
           "license": "NOASSERTION",
           "archived": false,
           "_verified": true
@@ -305,8 +305,8 @@
           "fullName": "MobSF/Mobile-Security-Framework-MobSF",
           "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
           "description": "Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.",
-          "stars": 22364,
-          "forks": 3839,
+          "stars": 22371,
+          "forks": 3837,
           "openIssues": 7,
           "language": "Python",
           "owner": {
@@ -337,7 +337,7 @@
           ],
           "createdAt": "2015-01-31T04:36:01Z",
           "pushedAt": "2026-11-25T02:14:14Z",
-          "updatedAt": "2026-11-27T09:03:19Z",
+          "updatedAt": "2026-11-28T09:25:52Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -348,9 +348,9 @@
           "fullName": "rizinorg/cutter",
           "url": "https://github.com/rizinorg/cutter",
           "description": "Free and Open Source Reverse Engineering Platform powered by rizin",
-          "stars": 20278,
-          "forks": 1560,
-          "openIssues": 506,
+          "stars": 20283,
+          "forks": 1559,
+          "openIssues": 504,
           "language": "C++",
           "owner": {
             "login": "rizinorg",
@@ -365,8 +365,8 @@
             "security"
           ],
           "createdAt": "2017-09-25T09:50:51Z",
-          "pushedAt": "2026-11-23T19:46:21Z",
-          "updatedAt": "2026-11-27T05:47:34Z",
+          "pushedAt": "2026-11-27T10:56:21Z",
+          "updatedAt": "2026-11-28T03:59:35Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -377,7 +377,7 @@
           "fullName": "Konloch/bytecode-viewer",
           "url": "https://github.com/Konloch/bytecode-viewer",
           "description": "A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)",
-          "stars": 15730,
+          "stars": 15729,
           "forks": 1303,
           "openIssues": 103,
           "language": "Java",
@@ -410,7 +410,7 @@
           ],
           "createdAt": "2014-10-14T10:26:46Z",
           "pushedAt": "2026-10-30T02:52:52Z",
-          "updatedAt": "2026-11-26T15:33:36Z",
+          "updatedAt": "2026-11-27T11:39:16Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -421,7 +421,7 @@
           "fullName": "java-decompiler/jd-gui",
           "url": "https://github.com/java-decompiler/jd-gui",
           "description": "A standalone Java Decompiler GUI",
-          "stars": 15234,
+          "stars": 15235,
           "forks": 2471,
           "openIssues": 248,
           "language": "Java",
@@ -433,7 +433,7 @@
           "topics": [],
           "createdAt": "2015-03-25T05:28:41Z",
           "pushedAt": "2024-07-08T18:45:59Z",
-          "updatedAt": "2026-11-27T06:33:45Z",
+          "updatedAt": "2026-11-27T21:20:25Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -444,9 +444,9 @@
           "fullName": "ReFirmLabs/binwalk",
           "url": "https://github.com/ReFirmLabs/binwalk",
           "description": "Firmware Analysis Tool",
-          "stars": 14753,
-          "forks": 1892,
-          "openIssues": 102,
+          "stars": 14756,
+          "forks": 1894,
+          "openIssues": 103,
           "language": "Rust",
           "owner": {
             "login": "ReFirmLabs",
@@ -456,7 +456,7 @@
           "topics": [],
           "createdAt": "2013-11-15T20:45:40Z",
           "pushedAt": "2026-08-11T15:27:34Z",
-          "updatedAt": "2026-11-27T06:54:14Z",
+          "updatedAt": "2026-11-28T05:57:02Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -467,9 +467,9 @@
           "fullName": "JuneYaooo/rea-video",
           "url": "https://github.com/JuneYaooo/rea-video",
           "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-          "stars": 13830,
-          "forks": 2004,
-          "openIssues": 13,
+          "stars": 14095,
+          "forks": 2046,
+          "openIssues": 14,
           "language": "Python",
           "owner": {
             "login": "JuneYaooo",
@@ -497,8 +497,8 @@
             "vlm"
           ],
           "createdAt": "2026-10-29T16:15:01Z",
-          "pushedAt": "2026-11-26T12:39:13Z",
-          "updatedAt": "2026-11-27T10:45:25Z",
+          "pushedAt": "2026-11-28T01:46:42Z",
+          "updatedAt": "2026-11-28T10:10:02Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": false
@@ -509,8 +509,8 @@
           "fullName": "ytisf/theZoo",
           "url": "https://github.com/ytisf/theZoo",
           "description": "A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public.",
-          "stars": 13614,
-          "forks": 2784,
+          "stars": 13615,
+          "forks": 2783,
           "openIssues": 89,
           "language": "Python",
           "owner": {
@@ -528,7 +528,7 @@
           ],
           "createdAt": "2014-01-09T18:55:35Z",
           "pushedAt": "2026-09-14T06:47:21Z",
-          "updatedAt": "2026-11-27T03:29:06Z",
+          "updatedAt": "2026-11-28T08:44:25Z",
           "license": "NOASSERTION",
           "archived": false,
           "_verified": true
@@ -539,8 +539,8 @@
           "fullName": "mrexodia/ida-pro-mcp",
           "url": "https://github.com/mrexodia/ida-pro-mcp",
           "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
-          "stars": 13599,
-          "forks": 1673,
+          "stars": 13608,
+          "forks": 1675,
           "openIssues": 59,
           "language": "Python",
           "owner": {
@@ -561,7 +561,7 @@
           ],
           "createdAt": "2025-03-25T22:23:41Z",
           "pushedAt": "2026-11-12T11:01:58Z",
-          "updatedAt": "2026-11-27T08:36:41Z",
+          "updatedAt": "2026-11-28T10:06:18Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -572,8 +572,8 @@
           "fullName": "OWASP/mastg",
           "url": "https://github.com/OWASP/mastg",
           "description": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.",
-          "stars": 13379,
-          "forks": 2862,
+          "stars": 13380,
+          "forks": 2863,
           "openIssues": 260,
           "language": "Python",
           "owner": {
@@ -604,7 +604,7 @@
           ],
           "createdAt": "2016-09-30T08:22:29Z",
           "pushedAt": "2026-11-24T10:50:23Z",
-          "updatedAt": "2026-11-27T06:47:09Z",
+          "updatedAt": "2026-11-27T14:57:58Z",
           "license": "CC-BY-SA-4.0",
           "archived": false,
           "_verified": true
@@ -615,8 +615,8 @@
           "fullName": "LaurieWired/GhidraMCP",
           "url": "https://github.com/LaurieWired/GhidraMCP",
           "description": "MCP Server for Ghidra",
-          "stars": 12059,
-          "forks": 1333,
+          "stars": 12068,
+          "forks": 1335,
           "openIssues": 93,
           "language": "Java",
           "owner": {
@@ -627,7 +627,7 @@
           "topics": [],
           "createdAt": "2025-03-23T05:36:55Z",
           "pushedAt": "2026-10-10T20:08:37Z",
-          "updatedAt": "2026-11-27T00:33:07Z",
+          "updatedAt": "2026-11-28T09:47:15Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -638,8 +638,8 @@
           "fullName": "WhiskeySockets/Baileys",
           "url": "https://github.com/WhiskeySockets/Baileys",
           "description": "Socket-based TS/JavaScript API for WhatsApp Web",
-          "stars": 11749,
-          "forks": 3544,
+          "stars": 11754,
+          "forks": 3548,
           "openIssues": 350,
           "language": "JavaScript",
           "owner": {
@@ -659,7 +659,7 @@
           ],
           "createdAt": "2022-01-12T20:38:14Z",
           "pushedAt": "2026-11-22T00:30:51Z",
-          "updatedAt": "2026-11-27T07:57:27Z",
+          "updatedAt": "2026-11-28T08:49:48Z",
           "license": "MIT",
           "archived": false,
           "_verified": false
@@ -670,9 +670,9 @@
           "fullName": "pwndbg/pwndbg",
           "url": "https://github.com/pwndbg/pwndbg",
           "description": "Exploit Development and Reverse Engineering with GDB & LLDB Made Easy",
-          "stars": 11254,
-          "forks": 1334,
-          "openIssues": 214,
+          "stars": 11255,
+          "forks": 1335,
+          "openIssues": 213,
           "language": "Python",
           "owner": {
             "login": "pwndbg",
@@ -700,8 +700,8 @@
             "reverse-engineering"
           ],
           "createdAt": "2015-02-22T21:35:19Z",
-          "pushedAt": "2026-11-26T16:14:52Z",
-          "updatedAt": "2026-11-27T01:26:32Z",
+          "pushedAt": "2026-11-28T02:34:32Z",
+          "updatedAt": "2026-11-28T01:03:39Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -712,9 +712,9 @@
           "fullName": "Jakeschincariol/replica-skill",
           "url": "https://github.com/Jakeschincariol/replica-skill",
           "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-          "stars": 10779,
-          "forks": 1992,
-          "openIssues": 47,
+          "stars": 10863,
+          "forks": 2006,
+          "openIssues": 48,
           "language": "Python",
           "owner": {
             "login": "Jakeschincariol",
@@ -734,7 +734,7 @@
           ],
           "createdAt": "2026-10-03T12:07:49Z",
           "pushedAt": "2026-10-03T12:07:53Z",
-          "updatedAt": "2026-11-27T10:28:55Z",
+          "updatedAt": "2026-11-28T10:02:04Z",
           "license": "MIT",
           "archived": false,
           "_verified": false
@@ -745,9 +745,9 @@
           "fullName": "rehan-remade/universal-modder",
           "url": "https://github.com/rehan-remade/universal-modder",
           "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-          "stars": 9903,
+          "stars": 9925,
           "forks": 1121,
-          "openIssues": 34,
+          "openIssues": 33,
           "language": "Python",
           "owner": {
             "login": "rehan-remade",
@@ -767,8 +767,8 @@
             "tmodloader"
           ],
           "createdAt": "2026-09-30T05:00:35Z",
-          "pushedAt": "2026-11-27T06:29:19Z",
-          "updatedAt": "2026-11-27T10:11:27Z",
+          "pushedAt": "2026-11-28T06:26:31Z",
+          "updatedAt": "2026-11-28T09:57:13Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -780,7 +780,7 @@
           "url": "https://github.com/alufers/mitmproxy2swagger",
           "description": "Automagically reverse-engineer REST APIs via capturing traffic",
           "stars": 9739,
-          "forks": 385,
+          "forks": 386,
           "openIssues": 19,
           "language": "HTML",
           "owner": {
@@ -796,7 +796,7 @@
           ],
           "createdAt": "2022-05-11T23:48:49Z",
           "pushedAt": "2026-11-23T18:38:13Z",
-          "updatedAt": "2026-11-27T07:20:23Z",
+          "updatedAt": "2026-11-27T16:46:26Z",
           "license": null,
           "archived": false,
           "_verified": false
@@ -807,8 +807,8 @@
           "fullName": "Perfare/Il2CppDumper",
           "url": "https://github.com/Perfare/Il2CppDumper",
           "description": "Unity il2cpp reverse engineer",
-          "stars": 9700,
-          "forks": 1989,
+          "stars": 9705,
+          "forks": 1990,
           "openIssues": 158,
           "language": "C#",
           "owner": {
@@ -824,7 +824,7 @@
           ],
           "createdAt": "2016-12-30T18:29:45Z",
           "pushedAt": "2024-08-18T17:01:30Z",
-          "updatedAt": "2026-11-27T08:13:07Z",
+          "updatedAt": "2026-11-28T04:29:58Z",
           "license": "MIT",
           "archived": false,
           "_verified": false
@@ -836,8 +836,8 @@
           "url": "https://github.com/unicorn-engine/unicorn",
           "description": "Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X86)",
           "stars": 9620,
-          "forks": 1611,
-          "openIssues": 283,
+          "forks": 1612,
+          "openIssues": 284,
           "language": "C",
           "owner": {
             "login": "unicorn-engine",
@@ -866,7 +866,7 @@
           ],
           "createdAt": "2015-08-20T16:35:45Z",
           "pushedAt": "2026-11-10T13:58:02Z",
-          "updatedAt": "2026-11-27T04:18:27Z",
+          "updatedAt": "2026-11-28T02:25:27Z",
           "license": "GPL-2.0",
           "archived": false,
           "_verified": false
@@ -877,7 +877,7 @@
           "fullName": "sensepost/objection",
           "url": "https://github.com/sensepost/objection",
           "description": "📱 objection - runtime mobile exploration",
-          "stars": 9541,
+          "stars": 9543,
           "forks": 1014,
           "openIssues": 58,
           "language": "Python",
@@ -898,7 +898,7 @@
           ],
           "createdAt": "2017-06-29T11:21:38Z",
           "pushedAt": "2026-10-27T11:34:43Z",
-          "updatedAt": "2026-11-27T09:31:15Z",
+          "updatedAt": "2026-11-28T04:29:30Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -909,8 +909,8 @@
           "fullName": "angr/angr",
           "url": "https://github.com/angr/angr",
           "description": "A powerful and user-friendly binary analysis platform!",
-          "stars": 9422,
-          "forks": 1265,
+          "stars": 9427,
+          "forks": 1267,
           "openIssues": 827,
           "language": "Python",
           "owner": {
@@ -924,8 +924,8 @@
             "binary"
           ],
           "createdAt": "2015-08-06T21:46:55Z",
-          "pushedAt": "2026-11-27T06:15:40Z",
-          "updatedAt": "2026-11-27T01:45:52Z",
+          "pushedAt": "2026-11-28T06:46:34Z",
+          "updatedAt": "2026-11-28T09:50:23Z",
           "license": "BSD-2-Clause",
           "archived": false,
           "_verified": true
@@ -936,8 +936,8 @@
           "fullName": "capstone-engine/capstone",
           "url": "https://github.com/capstone-engine/capstone",
           "description": "Capstone disassembly/disassembler framework for ARM, ARM64 (ARMv8), Alpha, BPF, Ethereum VM, HPPA, LoongArch, M68K, M680X, Mips, MOS65XX, PPC, RISC-V(rv32G/rv64G), SH, Sparc, SystemZ, TMS320C64X, TriCore, Webassembly, XCore and X86.",
-          "stars": 9223,
-          "forks": 1760,
+          "stars": 9226,
+          "forks": 1759,
           "openIssues": 353,
           "language": "C",
           "owner": {
@@ -969,7 +969,7 @@
           ],
           "createdAt": "2013-11-27T02:32:11Z",
           "pushedAt": "2026-11-26T16:24:02Z",
-          "updatedAt": "2026-11-27T07:09:27Z",
+          "updatedAt": "2026-11-28T05:16:59Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -980,7 +980,7 @@
           "fullName": "SimoneAvogadro/android-reverse-engineering-skill",
           "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
           "description": "Claude Code skill to support Android app's reverse engineering",
-          "stars": 8812,
+          "stars": 8820,
           "forks": 1011,
           "openIssues": 20,
           "language": "Shell",
@@ -992,7 +992,7 @@
           "topics": [],
           "createdAt": "2026-02-02T15:57:57Z",
           "pushedAt": "2026-10-12T08:15:55Z",
-          "updatedAt": "2026-11-27T10:42:08Z",
+          "updatedAt": "2026-11-28T06:05:55Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -1003,7 +1003,7 @@
           "fullName": "firerpa/lamda",
           "url": "https://github.com/firerpa/lamda",
           "description": "Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/frp/P2P networking, MCP/Agent, 160+ APIs, designed for multi-device clusters and engineered deployments.",
-          "stars": 8773,
+          "stars": 8774,
           "forks": 1191,
           "openIssues": 50,
           "language": "Python",
@@ -1035,7 +1035,7 @@
           ],
           "createdAt": "2022-07-10T03:20:56Z",
           "pushedAt": "2026-11-22T03:19:34Z",
-          "updatedAt": "2026-11-26T19:23:01Z",
+          "updatedAt": "2026-11-28T03:16:14Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -1046,9 +1046,9 @@
           "fullName": "avast/retdec",
           "url": "https://github.com/avast/retdec",
           "description": "RetDec is a retargetable machine-code decompiler based on LLVM.",
-          "stars": 8677,
+          "stars": 8676,
           "forks": 1003,
-          "openIssues": 458,
+          "openIssues": 459,
           "language": "C++",
           "owner": {
             "login": "avast",
@@ -1058,7 +1058,7 @@
           "topics": [],
           "createdAt": "2017-12-12T09:04:24Z",
           "pushedAt": "2026-05-26T09:04:25Z",
-          "updatedAt": "2026-11-26T06:30:30Z",
+          "updatedAt": "2026-11-27T23:18:00Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -1069,7 +1069,7 @@
           "fullName": "hugsy/gef",
           "url": "https://github.com/hugsy/gef",
           "description": "GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux",
-          "stars": 8453,
+          "stars": 8456,
           "forks": 846,
           "openIssues": 16,
           "language": "Python",
@@ -1101,7 +1101,7 @@
           ],
           "createdAt": "2015-03-26T22:25:45Z",
           "pushedAt": "2026-11-26T11:41:49Z",
-          "updatedAt": "2026-11-27T10:23:00Z",
+          "updatedAt": "2026-11-28T02:25:58Z",
           "license": "MIT",
           "archived": false,
           "_verified": false
@@ -1135,7 +1135,7 @@
           "fullName": "albertan017/LLM4Decompile",
           "url": "https://github.com/albertan017/LLM4Decompile",
           "description": "Reverse Engineering: Decompiling Binary Code with Large Language Models",
-          "stars": 7323,
+          "stars": 7324,
           "forks": 590,
           "openIssues": 46,
           "language": "Python",
@@ -1152,7 +1152,7 @@
           ],
           "createdAt": "2024-02-28T03:16:44Z",
           "pushedAt": "2026-02-12T03:02:03Z",
-          "updatedAt": "2026-11-27T08:58:37Z",
+          "updatedAt": "2026-11-28T09:51:30Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -1163,9 +1163,9 @@
           "fullName": "qybaihe/bla",
           "url": "https://github.com/qybaihe/bla",
           "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-          "stars": 7036,
-          "forks": 875,
-          "openIssues": 11,
+          "stars": 7097,
+          "forks": 884,
+          "openIssues": 12,
           "language": "TypeScript",
           "owner": {
             "login": "qybaihe",
@@ -1195,7 +1195,7 @@
           ],
           "createdAt": "2026-10-25T05:25:45Z",
           "pushedAt": "2026-11-26T00:57:04Z",
-          "updatedAt": "2026-11-27T10:41:20Z",
+          "updatedAt": "2026-11-28T09:18:31Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -1206,7 +1206,7 @@
           "fullName": "AloneMonkey/MonkeyDev",
           "url": "https://github.com/AloneMonkey/MonkeyDev",
           "description": "CaptainHook Tweak、Logos Tweak and Command-line Tool、Patch iOS Apps,  Without Jailbreak.",
-          "stars": 6817,
+          "stars": 6816,
           "forks": 1239,
           "openIssues": 187,
           "language": "Python",
@@ -1227,7 +1227,7 @@
           ],
           "createdAt": "2017-06-27T10:00:02Z",
           "pushedAt": "2026-11-02T04:48:57Z",
-          "updatedAt": "2026-11-27T01:24:55Z",
+          "updatedAt": "2026-11-27T13:29:46Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": false
@@ -1239,7 +1239,7 @@
           "url": "https://github.com/sigalor/whatsapp-web-reveng",
           "description": "Reverse engineering WhatsApp Web.",
           "stars": 6520,
-          "forks": 846,
+          "forks": 845,
           "openIssues": 157,
           "language": "JavaScript",
           "owner": {
@@ -1256,7 +1256,7 @@
           ],
           "createdAt": "2018-01-02T12:48:44Z",
           "pushedAt": "2024-04-22T11:38:56Z",
-          "updatedAt": "2026-11-25T23:24:48Z",
+          "updatedAt": "2026-11-28T03:58:55Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -1267,8 +1267,8 @@
           "fullName": "androguard/androguard",
           "url": "https://github.com/androguard/androguard",
           "description": "Reverse engineering and pentesting for Android applications ",
-          "stars": 6464,
-          "forks": 1178,
+          "stars": 6465,
+          "forks": 1177,
           "openIssues": 5,
           "language": "Python",
           "owner": {
@@ -1286,7 +1286,7 @@
           ],
           "createdAt": "2014-09-12T08:48:56Z",
           "pushedAt": "2026-10-25T09:40:31Z",
-          "updatedAt": "2026-11-27T05:47:56Z",
+          "updatedAt": "2026-11-28T03:59:17Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -1297,9 +1297,9 @@
           "fullName": "bethington/ghidra-mcp",
           "url": "https://github.com/bethington/ghidra-mcp",
           "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
-          "stars": 6379,
-          "forks": 406,
-          "openIssues": 26,
+          "stars": 6384,
+          "forks": 407,
+          "openIssues": 19,
           "language": "Java",
           "owner": {
             "login": "bethington",
@@ -1320,8 +1320,8 @@
             "static-analysis"
           ],
           "createdAt": "2025-08-30T06:40:03Z",
-          "pushedAt": "2026-11-27T01:17:22Z",
-          "updatedAt": "2026-11-27T09:11:33Z",
+          "pushedAt": "2026-11-28T09:07:39Z",
+          "updatedAt": "2026-11-28T04:12:48Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -1356,7 +1356,7 @@
           ],
           "createdAt": "2019-08-22T13:22:15Z",
           "pushedAt": "2026-10-23T23:47:10Z",
-          "updatedAt": "2026-11-27T07:31:06Z",
+          "updatedAt": "2026-11-28T02:27:26Z",
           "license": "GPL-2.0",
           "archived": false,
           "_verified": false
@@ -1367,9 +1367,9 @@
           "fullName": "jindrapetrik/jpexs-decompiler",
           "url": "https://github.com/jindrapetrik/jpexs-decompiler",
           "description": "JPEXS Free Flash Decompiler (FFDec) is open-source Flash SWF decompiler and editor. Extract and edit ActionScript, images, sounds, shapes, fonts, and other SWF resources.",
-          "stars": 6077,
-          "forks": 806,
-          "openIssues": 1,
+          "stars": 6080,
+          "forks": 807,
+          "openIssues": 0,
           "language": "Java",
           "owner": {
             "login": "jindrapetrik",
@@ -1384,8 +1384,8 @@
             "swf"
           ],
           "createdAt": "2014-05-10T17:20:56Z",
-          "pushedAt": "2026-11-26T22:32:25Z",
-          "updatedAt": "2026-11-27T05:43:44Z",
+          "pushedAt": "2026-11-28T09:56:04Z",
+          "updatedAt": "2026-11-28T04:20:00Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -1396,7 +1396,7 @@
           "fullName": "0xZ0F/Z0FCourse_ReverseEngineering",
           "url": "https://github.com/0xZ0F/Z0FCourse_ReverseEngineering",
           "description": "Reverse engineering focusing on x64 Windows.",
-          "stars": 6012,
+          "stars": 6015,
           "forks": 589,
           "openIssues": 3,
           "language": "C++",
@@ -1408,7 +1408,7 @@
           "topics": [],
           "createdAt": "2019-06-03T12:27:17Z",
           "pushedAt": "2026-07-25T18:49:51Z",
-          "updatedAt": "2026-11-25T21:09:24Z",
+          "updatedAt": "2026-11-28T03:58:39Z",
           "license": "AGPL-3.0",
           "archived": false,
           "_verified": true
@@ -1462,8 +1462,8 @@
           "fullName": "CreditTone/hooker",
           "url": "https://github.com/CreditTone/hooker",
           "description": "🔥🔥 hooker is a Frida-based reverse engineering toolkit for Android. It offers a user-friendly CLI, universal scripts, auto hook generation, memory roaming to detect activities/services, one-click SOCKS5 proxy setup, Frida JustTrustMe, and BoringSSL unpinning for all apps.",
-          "stars": 5356,
-          "forks": 1264,
+          "stars": 5357,
+          "forks": 1265,
           "openIssues": 49,
           "language": "JavaScript",
           "owner": {
@@ -1484,7 +1484,7 @@
           ],
           "createdAt": "2020-03-29T13:39:45Z",
           "pushedAt": "2026-09-11T02:27:44Z",
-          "updatedAt": "2026-11-27T10:41:46Z",
+          "updatedAt": "2026-11-28T09:45:12Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -1495,7 +1495,7 @@
           "fullName": "mentebinaria/retoolkit",
           "url": "https://github.com/mentebinaria/retoolkit",
           "description": "Reverse Engineer's Toolkit",
-          "stars": 5341,
+          "stars": 5340,
           "forks": 543,
           "openIssues": 4,
           "language": "Inno Setup",
@@ -1512,7 +1512,7 @@
           ],
           "createdAt": "2021-03-13T00:58:51Z",
           "pushedAt": "2026-09-10T22:01:34Z",
-          "updatedAt": "2026-11-26T08:09:59Z",
+          "updatedAt": "2026-11-27T11:43:58Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": false
@@ -1554,8 +1554,8 @@
           "fullName": "aloshdenny/reverse-SynthID",
           "url": "https://github.com/aloshdenny/reverse-SynthID",
           "description": "reverse engineering Gemini's SynthID detection",
-          "stars": 5130,
-          "forks": 525,
+          "stars": 5134,
+          "forks": 526,
           "openIssues": 19,
           "language": "Python",
           "owner": {
@@ -1566,7 +1566,7 @@
           "topics": [],
           "createdAt": "2025-12-16T03:47:56Z",
           "pushedAt": "2026-07-17T17:33:48Z",
-          "updatedAt": "2026-11-27T09:18:17Z",
+          "updatedAt": "2026-11-28T03:59:04Z",
           "license": "NOASSERTION",
           "archived": false,
           "_verified": true
@@ -1600,8 +1600,8 @@
           "fullName": "pret/pokered",
           "url": "https://github.com/pret/pokered",
           "description": "Disassembly of Pokémon Red/Blue",
-          "stars": 5047,
-          "forks": 1366,
+          "stars": 5048,
+          "forks": 1367,
           "openIssues": 22,
           "language": "Assembly",
           "owner": {
@@ -1618,7 +1618,7 @@
           ],
           "createdAt": "2013-07-06T02:27:16Z",
           "pushedAt": "2026-11-24T18:26:31Z",
-          "updatedAt": "2026-11-27T08:11:51Z",
+          "updatedAt": "2026-11-27T22:56:51Z",
           "license": null,
           "archived": false,
           "_verified": false
@@ -1659,7 +1659,7 @@
           "fullName": "Integuru-AI/Integuru",
           "url": "https://github.com/Integuru-AI/Integuru",
           "description": "The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs.",
-          "stars": 4802,
+          "stars": 4803,
           "forks": 374,
           "openIssues": 25,
           "language": "Python",
@@ -1688,7 +1688,7 @@
           ],
           "createdAt": "2024-10-22T23:11:25Z",
           "pushedAt": "2026-06-24T19:23:18Z",
-          "updatedAt": "2026-11-27T01:53:17Z",
+          "updatedAt": "2026-11-27T22:33:43Z",
           "license": "AGPL-3.0",
           "archived": false,
           "_verified": true
@@ -1774,12 +1774,41 @@
           "_verified": false
         },
         {
+          "id": 2408045,
+          "name": "pycdc",
+          "fullName": "zrax/pycdc",
+          "url": "https://github.com/zrax/pycdc",
+          "description": "C++ python bytecode disassembler and decompiler",
+          "stars": 4686,
+          "forks": 893,
+          "openIssues": 243,
+          "language": "C++",
+          "owner": {
+            "login": "zrax",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/714191?v=4",
+            "url": "https://github.com/zrax"
+          },
+          "topics": [
+            "cxx",
+            "decompiler",
+            "disassembler",
+            "hacktoberfest",
+            "python"
+          ],
+          "createdAt": "2011-09-18T04:16:33Z",
+          "pushedAt": "2026-04-07T05:58:13Z",
+          "updatedAt": "2026-11-27T14:10:31Z",
+          "license": "GPL-3.0",
+          "archived": false,
+          "_verified": true
+        },
+        {
           "id": 15958676,
           "name": "simplify",
           "fullName": "CalebFenton/simplify",
           "url": "https://github.com/CalebFenton/simplify",
           "description": "Android virtual machine and deobfuscator",
-          "stars": 4686,
+          "stars": 4685,
           "forks": 458,
           "openIssues": 33,
           "language": "Kotlin",
@@ -1807,39 +1836,10 @@
           ],
           "createdAt": "2014-01-16T05:14:02Z",
           "pushedAt": "2026-11-08T17:56:42Z",
-          "updatedAt": "2026-11-27T04:25:18Z",
+          "updatedAt": "2026-11-27T11:39:05Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": false
-        },
-        {
-          "id": 2408045,
-          "name": "pycdc",
-          "fullName": "zrax/pycdc",
-          "url": "https://github.com/zrax/pycdc",
-          "description": "C++ python bytecode disassembler and decompiler",
-          "stars": 4685,
-          "forks": 893,
-          "openIssues": 243,
-          "language": "C++",
-          "owner": {
-            "login": "zrax",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/714191?v=4",
-            "url": "https://github.com/zrax"
-          },
-          "topics": [
-            "cxx",
-            "decompiler",
-            "disassembler",
-            "hacktoberfest",
-            "python"
-          ],
-          "createdAt": "2011-09-18T04:16:33Z",
-          "pushedAt": "2026-04-07T05:58:13Z",
-          "updatedAt": "2026-11-27T04:19:52Z",
-          "license": "GPL-3.0",
-          "archived": false,
-          "_verified": true
         },
         {
           "id": 109531717,
@@ -1847,7 +1847,7 @@
           "fullName": "johnno1962/InjectionIII",
           "url": "https://github.com/johnno1962/InjectionIII",
           "description": "Re-write of Injection for Xcode in (mostly) Swift",
-          "stars": 4663,
+          "stars": 4662,
           "forks": 350,
           "openIssues": 5,
           "language": "Objective-C",
@@ -1870,7 +1870,7 @@
           ],
           "createdAt": "2017-11-04T21:31:08Z",
           "pushedAt": "2026-10-05T23:24:58Z",
-          "updatedAt": "2026-11-25T15:05:26Z",
+          "updatedAt": "2026-11-28T08:10:36Z",
           "license": "MIT",
           "archived": false,
           "_verified": false
@@ -1881,7 +1881,7 @@
           "fullName": "ReVanced/revanced-patches-template",
           "url": "https://github.com/ReVanced/revanced-patches-template",
           "description": "👋🧩Template repository for ReVanced Patches",
-          "stars": 4609,
+          "stars": 4611,
           "forks": 497,
           "openIssues": 6,
           "language": "Kotlin",
@@ -1900,7 +1900,7 @@
           ],
           "createdAt": "2022-03-20T20:06:01Z",
           "pushedAt": "2026-02-28T12:02:49Z",
-          "updatedAt": "2026-11-26T18:47:47Z",
+          "updatedAt": "2026-11-27T18:25:40Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": false
@@ -1911,7 +1911,7 @@
           "fullName": "RPISEC/Malware",
           "url": "https://github.com/RPISEC/Malware",
           "description": "Course materials for Malware Analysis by RPISEC",
-          "stars": 4589,
+          "stars": 4588,
           "forks": 877,
           "openIssues": 1,
           "language": "Other",
@@ -1923,7 +1923,7 @@
           "topics": [],
           "createdAt": "2016-01-08T16:10:44Z",
           "pushedAt": "2022-08-26T22:56:18Z",
-          "updatedAt": "2026-11-26T17:01:08Z",
+          "updatedAt": "2026-11-27T11:39:44Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -1934,7 +1934,7 @@
           "fullName": "orhun/binsider",
           "url": "https://github.com/orhun/binsider",
           "description": "Analyze ELF binaries like a boss 😼🕵️‍♂️",
-          "stars": 4537,
+          "stars": 4538,
           "forks": 115,
           "openIssues": 38,
           "language": "Rust",
@@ -1963,13 +1963,13 @@
           ],
           "createdAt": "2023-08-14T21:00:36Z",
           "pushedAt": "2026-11-22T00:11:02Z",
-          "updatedAt": "2026-11-25T23:24:55Z",
+          "updatedAt": "2026-11-27T11:51:01Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": false
         }
       ],
-      "total": 2583
+      "total": 2584
     },
     "protocol": {
       "key": "protocol",
@@ -1983,9 +1983,9 @@
           "fullName": "topjohnwu/Magisk",
           "url": "https://github.com/topjohnwu/Magisk",
           "description": "The Magic Mask for Android",
-          "stars": 64353,
-          "forks": 19561,
-          "openIssues": 67,
+          "stars": 64372,
+          "forks": 19578,
+          "openIssues": 65,
           "language": "Kotlin",
           "owner": {
             "login": "topjohnwu",
@@ -1995,7 +1995,7 @@
           "topics": [],
           "createdAt": "2016-09-08T12:42:53Z",
           "pushedAt": "2026-11-24T06:21:30Z",
-          "updatedAt": "2026-11-27T09:26:38Z",
+          "updatedAt": "2026-11-28T09:57:29Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -2006,9 +2006,9 @@
           "fullName": "skylot/jadx",
           "url": "https://github.com/skylot/jadx",
           "description": "Dex to Java decompiler",
-          "stars": 52051,
-          "forks": 5980,
-          "openIssues": 472,
+          "stars": 52073,
+          "forks": 5979,
+          "openIssues": 473,
           "language": "Java",
           "owner": {
             "login": "skylot",
@@ -2023,7 +2023,7 @@
           ],
           "createdAt": "2013-03-18T17:08:21Z",
           "pushedAt": "2026-11-25T22:02:06Z",
-          "updatedAt": "2026-11-27T10:40:45Z",
+          "updatedAt": "2026-11-28T10:08:52Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -2034,9 +2034,9 @@
           "fullName": "mitmproxy/mitmproxy",
           "url": "https://github.com/mitmproxy/mitmproxy",
           "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
-          "stars": 47228,
-          "forks": 5022,
-          "openIssues": 570,
+          "stars": 47241,
+          "forks": 5025,
+          "openIssues": 571,
           "language": "Python",
           "owner": {
             "login": "mitmproxy",
@@ -2058,7 +2058,7 @@
           ],
           "createdAt": "2010-02-16T04:10:13Z",
           "pushedAt": "2026-11-23T11:00:13Z",
-          "updatedAt": "2026-11-27T08:28:06Z",
+          "updatedAt": "2026-11-28T08:06:06Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -2069,9 +2069,9 @@
           "fullName": "GyulyVGC/sniffnet",
           "url": "https://github.com/GyulyVGC/sniffnet",
           "description": "Comfortably monitor your network traffic 🕵️‍♂️",
-          "stars": 43344,
-          "forks": 2029,
-          "openIssues": 58,
+          "stars": 43369,
+          "forks": 2026,
+          "openIssues": 60,
           "language": "Rust",
           "owner": {
             "login": "GyulyVGC",
@@ -2101,8 +2101,8 @@
             "windows"
           ],
           "createdAt": "2022-07-31T21:55:56Z",
-          "pushedAt": "2026-11-25T23:07:02Z",
-          "updatedAt": "2026-11-27T10:17:51Z",
+          "pushedAt": "2026-11-28T03:13:41Z",
+          "updatedAt": "2026-11-28T07:24:53Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -2113,7 +2113,7 @@
           "fullName": "iBotPeaches/Apktool",
           "url": "https://github.com/iBotPeaches/Apktool",
           "description": "A tool for reverse engineering Android apk files",
-          "stars": 27392,
+          "stars": 27401,
           "forks": 4275,
           "openIssues": 78,
           "language": "Java",
@@ -2132,7 +2132,7 @@
           ],
           "createdAt": "2012-03-19T17:46:53Z",
           "pushedAt": "2026-11-23T09:04:23Z",
-          "updatedAt": "2026-11-27T10:42:19Z",
+          "updatedAt": "2026-11-28T10:14:14Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -2143,8 +2143,8 @@
           "fullName": "LSPosed/LSPosed",
           "url": "https://github.com/LSPosed/LSPosed",
           "description": "LSPosed Framework",
-          "stars": 25678,
-          "forks": 3595,
+          "stars": 25691,
+          "forks": 3594,
           "openIssues": 5,
           "language": "Java",
           "owner": {
@@ -2158,7 +2158,7 @@
           ],
           "createdAt": "2020-12-12T08:39:37Z",
           "pushedAt": "2026-10-14T04:37:33Z",
-          "updatedAt": "2026-11-27T10:39:01Z",
+          "updatedAt": "2026-11-28T09:36:43Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -2170,7 +2170,7 @@
           "url": "https://github.com/android-hacker/VirtualXposed",
           "description": "A simple app to use Xposed without root, unlock the bootloader or modify system image, etc.",
           "stars": 16098,
-          "forks": 2525,
+          "forks": 2524,
           "openIssues": 162,
           "language": "Java",
           "owner": {
@@ -2198,7 +2198,7 @@
           "fullName": "Konloch/bytecode-viewer",
           "url": "https://github.com/Konloch/bytecode-viewer",
           "description": "A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)",
-          "stars": 15730,
+          "stars": 15729,
           "forks": 1303,
           "openIssues": 103,
           "language": "Java",
@@ -2231,7 +2231,7 @@
           ],
           "createdAt": "2014-10-14T10:26:46Z",
           "pushedAt": "2026-10-30T02:52:52Z",
-          "updatedAt": "2026-11-26T15:33:36Z",
+          "updatedAt": "2026-11-27T11:39:16Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -2242,9 +2242,9 @@
           "fullName": "gojue/ecapture",
           "url": "https://github.com/gojue/ecapture",
           "description": "Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\\arm64 and loong64.",
-          "stars": 15591,
-          "forks": 1660,
-          "openIssues": 4,
+          "stars": 15590,
+          "forks": 1661,
+          "openIssues": 3,
           "language": "C",
           "owner": {
             "login": "gojue",
@@ -2273,8 +2273,8 @@
             "wireshark"
           ],
           "createdAt": "2022-03-13T07:40:48Z",
-          "pushedAt": "2026-11-22T13:42:32Z",
-          "updatedAt": "2026-11-27T09:30:36Z",
+          "pushedAt": "2026-11-28T00:54:46Z",
+          "updatedAt": "2026-11-27T16:05:26Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -2285,7 +2285,7 @@
           "fullName": "txthinking/brook",
           "url": "https://github.com/txthinking/brook",
           "description": "A cross-platform programmable network tool",
-          "stars": 15203,
+          "stars": 15204,
           "forks": 2363,
           "openIssues": 24,
           "language": "Go",
@@ -2318,7 +2318,7 @@
           ],
           "createdAt": "2017-03-18T03:00:28Z",
           "pushedAt": "2026-11-25T10:15:03Z",
-          "updatedAt": "2026-11-27T02:35:43Z",
+          "updatedAt": "2026-11-28T02:16:14Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -2331,7 +2331,7 @@
           "description": "Modern Xposed Framework",
           "stars": 13357,
           "forks": 911,
-          "openIssues": 85,
+          "openIssues": 87,
           "language": "Kotlin",
           "owner": {
             "login": "JingMatrix",
@@ -2347,7 +2347,7 @@
           ],
           "createdAt": "2023-07-20T18:03:30Z",
           "pushedAt": "2026-11-24T22:21:48Z",
-          "updatedAt": "2026-11-27T10:44:44Z",
+          "updatedAt": "2026-11-28T08:29:09Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -2358,8 +2358,8 @@
           "fullName": "secdev/scapy",
           "url": "https://github.com/secdev/scapy",
           "description": "Scapy: the Python-based interactive packet manipulation program & library.",
-          "stars": 12720,
-          "forks": 2298,
+          "stars": 12719,
+          "forks": 2299,
           "openIssues": 140,
           "language": "Python",
           "owner": {
@@ -2385,7 +2385,7 @@
           ],
           "createdAt": "2015-10-01T17:06:46Z",
           "pushedAt": "2026-11-27T05:31:19Z",
-          "updatedAt": "2026-11-27T08:11:59Z",
+          "updatedAt": "2026-11-27T20:16:04Z",
           "license": "GPL-2.0",
           "archived": false,
           "_verified": true
@@ -2396,9 +2396,9 @@
           "fullName": "Jakeschincariol/replica-skill",
           "url": "https://github.com/Jakeschincariol/replica-skill",
           "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-          "stars": 10779,
-          "forks": 1992,
-          "openIssues": 47,
+          "stars": 10863,
+          "forks": 2006,
+          "openIssues": 48,
           "language": "Python",
           "owner": {
             "login": "Jakeschincariol",
@@ -2418,7 +2418,7 @@
           ],
           "createdAt": "2026-10-03T12:07:49Z",
           "pushedAt": "2026-10-03T12:07:53Z",
-          "updatedAt": "2026-11-27T10:28:55Z",
+          "updatedAt": "2026-11-28T10:02:04Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -2430,7 +2430,7 @@
           "url": "https://github.com/LSPosed/MagiskOnWSALocal",
           "description": "Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android)",
           "stars": 10602,
-          "forks": 25231,
+          "forks": 25229,
           "openIssues": 3,
           "language": "Shell",
           "owner": {
@@ -2448,7 +2448,7 @@
           ],
           "createdAt": "2022-08-14T06:56:53Z",
           "pushedAt": "2025-09-20T14:21:41Z",
-          "updatedAt": "2026-11-27T01:55:14Z",
+          "updatedAt": "2026-11-28T06:29:42Z",
           "license": "AGPL-3.0",
           "archived": false,
           "_verified": true
@@ -2459,8 +2459,8 @@
           "fullName": "wireshark/wireshark",
           "url": "https://github.com/wireshark/wireshark",
           "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. You're welcome to submit pull requests there.",
-          "stars": 10331,
-          "forks": 2279,
+          "stars": 10351,
+          "forks": 2277,
           "openIssues": 2,
           "language": "C",
           "owner": {
@@ -2475,8 +2475,8 @@
             "wireshark"
           ],
           "createdAt": "2014-06-29T18:37:22Z",
-          "pushedAt": "2026-11-27T08:03:56Z",
-          "updatedAt": "2026-11-27T09:44:09Z",
+          "pushedAt": "2026-11-28T09:00:27Z",
+          "updatedAt": "2026-11-28T09:25:05Z",
           "license": "GPL-2.0",
           "archived": false,
           "_verified": true
@@ -2488,7 +2488,7 @@
           "url": "https://github.com/alufers/mitmproxy2swagger",
           "description": "Automagically reverse-engineer REST APIs via capturing traffic",
           "stars": 9739,
-          "forks": 385,
+          "forks": 386,
           "openIssues": 19,
           "language": "HTML",
           "owner": {
@@ -2504,7 +2504,7 @@
           ],
           "createdAt": "2022-05-11T23:48:49Z",
           "pushedAt": "2026-11-23T18:38:13Z",
-          "updatedAt": "2026-11-27T07:20:23Z",
+          "updatedAt": "2026-11-27T16:46:26Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -2515,7 +2515,7 @@
           "fullName": "SimoneAvogadro/android-reverse-engineering-skill",
           "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
           "description": "Claude Code skill to support Android app's reverse engineering",
-          "stars": 8812,
+          "stars": 8820,
           "forks": 1011,
           "openIssues": 20,
           "language": "Shell",
@@ -2527,7 +2527,7 @@
           "topics": [],
           "createdAt": "2026-02-02T15:57:57Z",
           "pushedAt": "2026-10-12T08:15:55Z",
-          "updatedAt": "2026-11-27T10:42:08Z",
+          "updatedAt": "2026-11-28T06:05:55Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -2538,7 +2538,7 @@
           "fullName": "firerpa/lamda",
           "url": "https://github.com/firerpa/lamda",
           "description": "Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/frp/P2P networking, MCP/Agent, 160+ APIs, designed for multi-device clusters and engineered deployments.",
-          "stars": 8773,
+          "stars": 8774,
           "forks": 1191,
           "openIssues": 50,
           "language": "Python",
@@ -2570,7 +2570,7 @@
           ],
           "createdAt": "2022-07-10T03:20:56Z",
           "pushedAt": "2026-11-22T03:19:34Z",
-          "updatedAt": "2026-11-26T19:23:01Z",
+          "updatedAt": "2026-11-28T03:16:14Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -2581,7 +2581,7 @@
           "fullName": "Genymobile/gnirehtet",
           "url": "https://github.com/Genymobile/gnirehtet",
           "description": "Gnirehtet provides reverse tethering for Android",
-          "stars": 8098,
+          "stars": 8099,
           "forks": 748,
           "openIssues": 331,
           "language": "Java",
@@ -2600,7 +2600,7 @@
           ],
           "createdAt": "2017-02-09T16:01:13Z",
           "pushedAt": "2024-08-11T05:17:19Z",
-          "updatedAt": "2026-11-27T05:38:37Z",
+          "updatedAt": "2026-11-27T19:49:52Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -2640,9 +2640,9 @@
           "fullName": "arkime/arkime",
           "url": "https://github.com/arkime/arkime",
           "description": "Arkime is an open source, large scale, full packet capturing, indexing, and database system.",
-          "stars": 7593,
-          "forks": 1181,
-          "openIssues": 42,
+          "stars": 7595,
+          "forks": 1182,
+          "openIssues": 41,
           "language": "C",
           "owner": {
             "login": "arkime",
@@ -2660,8 +2660,8 @@
             "security"
           ],
           "createdAt": "2012-07-06T16:10:55Z",
-          "pushedAt": "2026-11-26T12:46:51Z",
-          "updatedAt": "2026-11-26T04:36:07Z",
+          "pushedAt": "2026-11-27T22:57:22Z",
+          "updatedAt": "2026-11-27T19:26:42Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -2672,7 +2672,7 @@
           "fullName": "TonyChen56/WeChatRobot",
           "url": "https://github.com/TonyChen56/WeChatRobot",
           "description": "微信HOOK、微信机器人   wxhook，数据库解密 微信公众号采集 微信公众号爬虫，企业微信HOOK",
-          "stars": 7253,
+          "stars": 7255,
           "forks": 2400,
           "openIssues": 1,
           "language": "C++",
@@ -2689,7 +2689,7 @@
           ],
           "createdAt": "2019-07-21T06:06:23Z",
           "pushedAt": "2025-12-17T05:05:32Z",
-          "updatedAt": "2026-11-26T02:15:35Z",
+          "updatedAt": "2026-11-28T09:31:32Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -2700,9 +2700,9 @@
           "fullName": "qybaihe/bla",
           "url": "https://github.com/qybaihe/bla",
           "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-          "stars": 7036,
-          "forks": 875,
-          "openIssues": 11,
+          "stars": 7098,
+          "forks": 884,
+          "openIssues": 12,
           "language": "TypeScript",
           "owner": {
             "login": "qybaihe",
@@ -2732,7 +2732,7 @@
           ],
           "createdAt": "2026-10-25T05:25:45Z",
           "pushedAt": "2026-11-26T00:57:04Z",
-          "updatedAt": "2026-11-27T10:41:20Z",
+          "updatedAt": "2026-11-28T10:13:58Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -2743,8 +2743,8 @@
           "fullName": "androguard/androguard",
           "url": "https://github.com/androguard/androguard",
           "description": "Reverse engineering and pentesting for Android applications ",
-          "stars": 6464,
-          "forks": 1178,
+          "stars": 6465,
+          "forks": 1177,
           "openIssues": 5,
           "language": "Python",
           "owner": {
@@ -2762,7 +2762,7 @@
           ],
           "createdAt": "2014-09-12T08:48:56Z",
           "pushedAt": "2026-10-25T09:40:31Z",
-          "updatedAt": "2026-11-27T05:47:56Z",
+          "updatedAt": "2026-11-28T03:59:17Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -2773,7 +2773,7 @@
           "fullName": "LSPosed/LSPosed.github.io",
           "url": "https://github.com/LSPosed/LSPosed.github.io",
           "description": "暂无描述",
-          "stars": 6374,
+          "stars": 6376,
           "forks": 257,
           "openIssues": 0,
           "language": "HTML",
@@ -2785,8 +2785,34 @@
           "topics": [],
           "createdAt": "2022-01-20T12:39:32Z",
           "pushedAt": "2026-07-29T12:39:05Z",
-          "updatedAt": "2026-11-27T07:40:03Z",
+          "updatedAt": "2026-11-27T15:36:24Z",
           "license": null,
+          "archived": false,
+          "_verified": true
+        },
+        {
+          "id": 710898979,
+          "name": "HyperCeiler",
+          "fullName": "ReChronoRain/HyperCeiler",
+          "url": "https://github.com/ReChronoRain/HyperCeiler",
+          "description": "HyperOS enhancement module - Make HyperOS Great Again!",
+          "stars": 5835,
+          "forks": 487,
+          "openIssues": 308,
+          "language": "Java",
+          "owner": {
+            "login": "ReChronoRain",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/132638304?v=4",
+            "url": "https://github.com/ReChronoRain"
+          },
+          "topics": [
+            "xposed",
+            "xposed-module"
+          ],
+          "createdAt": "2023-10-27T17:17:42Z",
+          "pushedAt": "2026-11-26T10:42:47Z",
+          "updatedAt": "2026-11-28T06:54:56Z",
+          "license": "AGPL-3.0",
           "archived": false,
           "_verified": true
         },
@@ -2796,7 +2822,7 @@
           "fullName": "cinit/QAuxiliary",
           "url": "https://github.com/cinit/QAuxiliary",
           "description": "QNotified phoenix - To make OICQ great again",
-          "stars": 5827,
+          "stars": 5829,
           "forks": 421,
           "openIssues": 265,
           "language": "Java",
@@ -2814,35 +2840,9 @@
             "xposed-module"
           ],
           "createdAt": "2022-01-29T06:12:36Z",
-          "pushedAt": "2026-11-27T01:08:42Z",
-          "updatedAt": "2026-11-27T10:33:53Z",
+          "pushedAt": "2026-11-27T16:01:28Z",
+          "updatedAt": "2026-11-27T19:05:53Z",
           "license": "NOASSERTION",
-          "archived": false,
-          "_verified": true
-        },
-        {
-          "id": 710898979,
-          "name": "HyperCeiler",
-          "fullName": "ReChronoRain/HyperCeiler",
-          "url": "https://github.com/ReChronoRain/HyperCeiler",
-          "description": "HyperOS enhancement module - Make HyperOS Great Again!",
-          "stars": 5823,
-          "forks": 487,
-          "openIssues": 309,
-          "language": "Java",
-          "owner": {
-            "login": "ReChronoRain",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/132638304?v=4",
-            "url": "https://github.com/ReChronoRain"
-          },
-          "topics": [
-            "xposed",
-            "xposed-module"
-          ],
-          "createdAt": "2023-10-27T17:17:42Z",
-          "pushedAt": "2026-11-26T10:42:47Z",
-          "updatedAt": "2026-11-27T08:06:45Z",
-          "license": "AGPL-3.0",
           "archived": false,
           "_verified": true
         },
@@ -2852,7 +2852,7 @@
           "fullName": "Dr-TSNG/Hide-My-Applist",
           "url": "https://github.com/Dr-TSNG/Hide-My-Applist",
           "description": "An Xposed module to intercept applist detections",
-          "stars": 5696,
+          "stars": 5697,
           "forks": 527,
           "openIssues": 14,
           "language": "Kotlin",
@@ -2867,7 +2867,7 @@
           ],
           "createdAt": "2021-03-19T14:12:50Z",
           "pushedAt": "2026-08-01T17:16:42Z",
-          "updatedAt": "2026-11-26T15:11:32Z",
+          "updatedAt": "2026-11-27T13:30:43Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -2921,7 +2921,7 @@
           "fullName": "Fuzion24/JustTrustMe",
           "url": "https://github.com/Fuzion24/JustTrustMe",
           "description": "An xposed module that disables SSL certificate checking for the purposes of auditing an app with cert pinning",
-          "stars": 5365,
+          "stars": 5364,
           "forks": 829,
           "openIssues": 22,
           "language": "Java",
@@ -2933,7 +2933,7 @@
           "topics": [],
           "createdAt": "2014-07-24T23:45:05Z",
           "pushedAt": "2024-09-02T19:03:26Z",
-          "updatedAt": "2026-11-27T05:48:23Z",
+          "updatedAt": "2026-11-27T11:39:12Z",
           "license": "NOASSERTION",
           "archived": false,
           "_verified": true
@@ -2944,8 +2944,8 @@
           "fullName": "CreditTone/hooker",
           "url": "https://github.com/CreditTone/hooker",
           "description": "🔥🔥 hooker is a Frida-based reverse engineering toolkit for Android. It offers a user-friendly CLI, universal scripts, auto hook generation, memory roaming to detect activities/services, one-click SOCKS5 proxy setup, Frida JustTrustMe, and BoringSSL unpinning for all apps.",
-          "stars": 5356,
-          "forks": 1264,
+          "stars": 5357,
+          "forks": 1265,
           "openIssues": 49,
           "language": "JavaScript",
           "owner": {
@@ -2966,7 +2966,7 @@
           ],
           "createdAt": "2020-03-29T13:39:45Z",
           "pushedAt": "2026-09-11T02:27:44Z",
-          "updatedAt": "2026-11-27T10:41:46Z",
+          "updatedAt": "2026-11-28T09:45:12Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -2977,7 +2977,7 @@
           "fullName": "domcyrus/rustnet",
           "url": "https://github.com/domcyrus/rustnet",
           "description": "Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed.",
-          "stars": 5270,
+          "stars": 5271,
           "forks": 251,
           "openIssues": 23,
           "language": "Rust",
@@ -3008,8 +3008,8 @@
             "windows"
           ],
           "createdAt": "2025-04-27T14:29:47Z",
-          "pushedAt": "2026-11-27T09:59:39Z",
-          "updatedAt": "2026-11-27T07:48:52Z",
+          "pushedAt": "2026-11-27T19:45:47Z",
+          "updatedAt": "2026-11-27T18:16:37Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -3021,7 +3021,7 @@
           "url": "https://github.com/vaibhavpandeyvpz/apkstudio",
           "description": "Open-source, cross platform Qt6 based IDE for reverse-engineering Android application packages. It features a friendly IDE-like layout including code editor with syntax highlighting support for *.smali code files.",
           "stars": 4756,
-          "forks": 754,
+          "forks": 755,
           "openIssues": 5,
           "language": "C++",
           "owner": {
@@ -3102,7 +3102,7 @@
           "url": "https://github.com/tiann/epic",
           "description": "Dynamic java method AOP hook for Android(continution of Dexposed on ART), Supporting 5.0~11",
           "stars": 4548,
-          "forks": 811,
+          "forks": 809,
           "openIssues": 18,
           "language": "Java",
           "owner": {
@@ -3132,9 +3132,9 @@
           "fullName": "frknkrc44/HMA-OSS",
           "url": "https://github.com/frknkrc44/HMA-OSS",
           "description": "A Zygisk module to hide your app list, settings, package installers and more. It is a fork of Hide My Applist project, but LSPosed dependency is replaced with Zygisk.",
-          "stars": 4308,
-          "forks": 271,
-          "openIssues": 7,
+          "stars": 4323,
+          "forks": 272,
+          "openIssues": 5,
           "language": "Kotlin",
           "owner": {
             "login": "frknkrc44",
@@ -3147,8 +3147,8 @@
             "zygisk-module"
           ],
           "createdAt": "2025-09-05T20:21:21Z",
-          "pushedAt": "2026-11-26T20:49:23Z",
-          "updatedAt": "2026-11-27T10:00:04Z",
+          "pushedAt": "2026-11-28T00:59:00Z",
+          "updatedAt": "2026-11-28T09:35:55Z",
           "license": "AGPL-3.0",
           "archived": false,
           "_verified": true
@@ -3159,7 +3159,7 @@
           "fullName": "mywalkb/LSPosed_mod",
           "url": "https://github.com/mywalkb/LSPosed_mod",
           "description": "My changes to LSPosed",
-          "stars": 4298,
+          "stars": 4296,
           "forks": 267,
           "openIssues": 55,
           "language": "Java",
@@ -3171,7 +3171,7 @@
           "topics": [],
           "createdAt": "2022-03-28T08:05:38Z",
           "pushedAt": "2024-09-30T03:52:00Z",
-          "updatedAt": "2026-11-26T10:10:39Z",
+          "updatedAt": "2026-11-28T05:51:11Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -3209,7 +3209,7 @@
           "fullName": "Xposed-Modules-Repo/top.hookvip.pro",
           "url": "https://github.com/Xposed-Modules-Repo/top.hookvip.pro",
           "description": "NewHookVip",
-          "stars": 4215,
+          "stars": 4221,
           "forks": 92,
           "openIssues": 145,
           "language": "Other",
@@ -3225,7 +3225,7 @@
           ],
           "createdAt": "2024-09-25T07:10:56Z",
           "pushedAt": "2026-10-15T13:59:56Z",
-          "updatedAt": "2026-11-27T07:43:30Z",
+          "updatedAt": "2026-11-28T08:27:58Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -3236,8 +3236,8 @@
           "fullName": "APKLab/APKLab",
           "url": "https://github.com/APKLab/APKLab",
           "description": "Android Reverse-Engineering Workbench for VS Code",
-          "stars": 4080,
-          "forks": 347,
+          "stars": 4081,
+          "forks": 348,
           "openIssues": 24,
           "language": "TypeScript",
           "owner": {
@@ -3267,7 +3267,7 @@
           ],
           "createdAt": "2020-05-09T17:18:38Z",
           "pushedAt": "2026-07-16T06:15:21Z",
-          "updatedAt": "2026-11-27T02:36:59Z",
+          "updatedAt": "2026-11-27T11:56:50Z",
           "license": "AGPL-3.0",
           "archived": false,
           "_verified": true
@@ -3295,7 +3295,7 @@
           ],
           "createdAt": "2025-02-17T01:20:18Z",
           "pushedAt": "2026-10-01T13:57:50Z",
-          "updatedAt": "2026-11-27T09:40:03Z",
+          "updatedAt": "2026-11-28T02:58:40Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -3341,8 +3341,8 @@
           "fullName": "Mouseww/anything-analyzer",
           "url": "https://github.com/Mouseww/anything-analyzer",
           "description": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
-          "stars": 3925,
-          "forks": 690,
+          "stars": 3927,
+          "forks": 691,
           "openIssues": 52,
           "language": "TypeScript",
           "owner": {
@@ -3364,7 +3364,7 @@
           ],
           "createdAt": "2026-04-12T09:12:57Z",
           "pushedAt": "2026-11-16T02:26:03Z",
-          "updatedAt": "2026-11-27T10:01:12Z",
+          "updatedAt": "2026-11-28T06:36:14Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -3407,7 +3407,7 @@
           "fullName": "matthart1983/netwatch",
           "url": "https://github.com/matthart1983/netwatch",
           "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
-          "stars": 3831,
+          "stars": 3863,
           "forks": 182,
           "openIssues": 6,
           "language": "Rust",
@@ -3429,7 +3429,7 @@
           ],
           "createdAt": "2026-02-14T21:24:32Z",
           "pushedAt": "2026-11-21T23:57:25Z",
-          "updatedAt": "2026-11-27T08:11:16Z",
+          "updatedAt": "2026-11-28T09:51:32Z",
           "license": "MIT",
           "archived": false,
           "_verified": true
@@ -3455,7 +3455,7 @@
           ],
           "createdAt": "2015-05-19T02:46:54Z",
           "pushedAt": "2026-11-24T18:38:00Z",
-          "updatedAt": "2026-11-27T08:13:14Z",
+          "updatedAt": "2026-11-27T17:47:17Z",
           "license": "NOASSERTION",
           "archived": false,
           "_verified": true
@@ -3466,8 +3466,8 @@
           "fullName": "LSPosed/CorePatch",
           "url": "https://github.com/LSPosed/CorePatch",
           "description": "Disable signature verification For Android",
-          "stars": 3613,
-          "forks": 275,
+          "stars": 3617,
+          "forks": 274,
           "openIssues": 11,
           "language": "Kotlin",
           "owner": {
@@ -3482,7 +3482,7 @@
           ],
           "createdAt": "2017-11-17T15:59:44Z",
           "pushedAt": "2026-11-15T16:35:13Z",
-          "updatedAt": "2026-11-27T10:05:39Z",
+          "updatedAt": "2026-11-28T06:23:46Z",
           "license": null,
           "archived": false,
           "_verified": true
@@ -3493,8 +3493,8 @@
           "fullName": "basil00/WinDivert",
           "url": "https://github.com/basil00/WinDivert",
           "description": "WinDivert: Windows Packet Divert",
-          "stars": 3364,
-          "forks": 608,
+          "stars": 3366,
+          "forks": 607,
           "openIssues": 59,
           "language": "C",
           "owner": {
@@ -3513,7 +3513,7 @@
           ],
           "createdAt": "2011-08-19T12:07:10Z",
           "pushedAt": "2026-11-25T03:02:05Z",
-          "updatedAt": "2026-11-27T10:01:02Z",
+          "updatedAt": "2026-11-28T06:57:22Z",
           "license": "NOASSERTION",
           "archived": false,
           "_verified": true
@@ -3524,9 +3524,9 @@
           "fullName": "ThirteenAG/WidescreenFixesPack",
           "url": "https://github.com/ThirteenAG/WidescreenFixesPack",
           "description": "Plugins to make or improve widescreen resolutions support in games, add more features and fix bugs.",
-          "stars": 3361,
+          "stars": 3364,
           "forks": 277,
-          "openIssues": 1,
+          "openIssues": 7,
           "language": "C++",
           "owner": {
             "login": "ThirteenAG",
@@ -3545,8 +3545,8 @@
             "widescreen-fixes"
           ],
           "createdAt": "2014-03-02T10:19:18Z",
-          "pushedAt": "2026-11-27T10:13:27Z",
-          "updatedAt": "2026-11-27T07:29:43Z",
+          "pushedAt": "2026-11-28T08:51:35Z",
+          "updatedAt": "2026-11-28T09:23:54Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -3557,9 +3557,9 @@
           "fullName": "LSPosed/LSPrivilege",
           "url": "https://github.com/LSPosed/LSPrivilege",
           "description": "暂无描述",
-          "stars": 3285,
-          "forks": 761,
-          "openIssues": 407,
+          "stars": 3296,
+          "forks": 765,
+          "openIssues": 417,
           "language": "Kotlin",
           "owner": {
             "login": "LSPosed",
@@ -3569,7 +3569,7 @@
           "topics": [],
           "createdAt": "2026-07-29T05:04:25Z",
           "pushedAt": "2026-11-27T00:57:50Z",
-          "updatedAt": "2026-11-27T08:24:39Z",
+          "updatedAt": "2026-11-28T09:25:00Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -3605,7 +3605,7 @@
           ],
           "createdAt": "2013-04-14T21:46:15Z",
           "pushedAt": "2026-11-20T18:27:03Z",
-          "updatedAt": "2026-11-27T01:08:10Z",
+          "updatedAt": "2026-11-27T17:56:52Z",
           "license": "NOASSERTION",
           "archived": false,
           "_verified": true
@@ -3618,7 +3618,7 @@
           "description": "Hook  WeChat  / 微信逆向",
           "stars": 3209,
           "forks": 828,
-          "openIssues": 117,
+          "openIssues": 118,
           "language": "C++",
           "owner": {
             "login": "ttttupup",
@@ -3644,7 +3644,7 @@
           "fullName": "NexAlloy/NexAlloy",
           "url": "https://github.com/NexAlloy/NexAlloy",
           "description": "ChsBuffer's LSPosed module, powered by Morphe, ReVanced, and beyond. (formerly ReVanced Xposed)",
-          "stars": 3199,
+          "stars": 3207,
           "forks": 154,
           "openIssues": 4,
           "language": "Kotlin",
@@ -3663,8 +3663,8 @@
             "youtube-music"
           ],
           "createdAt": "2024-06-16T13:36:30Z",
-          "pushedAt": "2026-11-26T16:07:46Z",
-          "updatedAt": "2026-11-27T06:38:44Z",
+          "pushedAt": "2026-11-27T13:15:22Z",
+          "updatedAt": "2026-11-28T09:29:56Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
@@ -3759,7 +3759,7 @@
           "fullName": "zinja-coder/jadx-ai-mcp",
           "url": "https://github.com/zinja-coder/jadx-ai-mcp",
           "description": "Plugin for JADX to integrate MCP server",
-          "stars": 3041,
+          "stars": 3040,
           "forks": 285,
           "openIssues": 6,
           "language": "Java",
@@ -3785,7 +3785,7 @@
           ],
           "createdAt": "2025-04-07T17:28:54Z",
           "pushedAt": "2026-10-19T00:39:37Z",
-          "updatedAt": "2026-11-27T08:19:21Z",
+          "updatedAt": "2026-11-27T11:51:24Z",
           "license": "Apache-2.0",
           "archived": false,
           "_verified": true
@@ -3853,7 +3853,7 @@
           "fullName": "7723mod/NPatch",
           "url": "https://github.com/7723mod/NPatch",
           "description": "NPatch是一个复刻自LSPatch，以LSPosed为基础的免root的Xposed框架",
-          "stars": 2867,
+          "stars": 2880,
           "forks": 155,
           "openIssues": 20,
           "language": "Kotlin",
@@ -3869,13 +3869,13 @@
           ],
           "createdAt": "2025-08-17T15:00:19Z",
           "pushedAt": "2026-11-21T03:50:10Z",
-          "updatedAt": "2026-11-27T07:51:36Z",
+          "updatedAt": "2026-11-28T06:22:08Z",
           "license": "GPL-3.0",
           "archived": false,
           "_verified": true
         }
       ],
-      "total": 1271
+      "total": 1270
     }
   },
   "discovery": {
@@ -3890,9 +3890,9 @@
         "fullName": "qybaihe/bla",
         "url": "https://github.com/qybaihe/bla",
         "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-        "stars": 7036,
-        "forks": 875,
-        "openIssues": 11,
+        "stars": 7098,
+        "forks": 884,
+        "openIssues": 12,
         "language": "TypeScript",
         "owner": {
           "login": "qybaihe",
@@ -3922,7 +3922,7 @@
         ],
         "createdAt": "2026-10-25T05:25:45Z",
         "pushedAt": "2026-11-26T00:57:04Z",
-        "updatedAt": "2026-11-27T10:41:20Z",
+        "updatedAt": "2026-11-28T10:13:58Z",
         "license": "MIT",
         "archived": false
       },
@@ -3963,9 +3963,9 @@
         "fullName": "hoangsvit/google-ai",
         "url": "https://github.com/hoangsvit/google-ai",
         "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.",
-        "stars": 622,
-        "forks": 144,
-        "openIssues": 14,
+        "stars": 632,
+        "forks": 147,
+        "openIssues": 15,
         "language": "Python",
         "owner": {
           "login": "hoangsvit",
@@ -3980,8 +3980,8 @@
           "google-ai"
         ],
         "createdAt": "2026-11-18T15:17:53Z",
-        "pushedAt": "2026-11-27T10:27:03Z",
-        "updatedAt": "2026-11-27T09:04:34Z",
+        "pushedAt": "2026-11-27T14:09:14Z",
+        "updatedAt": "2026-11-28T05:18:11Z",
         "license": null,
         "archived": false
       },
@@ -3991,9 +3991,9 @@
         "fullName": "ZigZagBoi1/PS5-14.10-Research",
         "url": "https://github.com/ZigZagBoi1/PS5-14.10-Research",
         "description": "Open PS5 firmware 14.10 research: Lua userland experiments, syscall and attack-surface analysis. Kernel read/write and a complete exploit are not demonstrated.",
-        "stars": 581,
+        "stars": 583,
         "forks": 70,
-        "openIssues": 21,
+        "openIssues": 3,
         "language": "Assembly",
         "owner": {
           "login": "ZigZagBoi1",
@@ -4007,8 +4007,8 @@
           "ps5-tools"
         ],
         "createdAt": "2026-10-16T00:46:59Z",
-        "pushedAt": "2026-11-22T16:45:47Z",
-        "updatedAt": "2026-11-27T10:23:55Z",
+        "pushedAt": "2026-11-28T00:27:43Z",
+        "updatedAt": "2026-11-27T20:45:37Z",
         "license": "NOASSERTION",
         "archived": false
       },
@@ -4018,7 +4018,7 @@
         "fullName": "Minglink/dsh-workflows",
         "url": "https://github.com/Minglink/dsh-workflows",
         "description": "Ready-to-run .wflite.zip workflows for DeepSeek Harness (dsh-workflow-lite 0.11.0): arXiv-grounded LLM red-teaming & safety evaluation (v3), prompt refinery (v2), and reverse engineering.",
-        "stars": 314,
+        "stars": 316,
         "forks": 139,
         "openIssues": 2,
         "language": "Python",
@@ -4048,8 +4048,8 @@
           "workflow"
         ],
         "createdAt": "2026-11-01T05:35:30Z",
-        "pushedAt": "2026-11-22T21:27:49Z",
-        "updatedAt": "2026-11-26T14:27:52Z",
+        "pushedAt": "2026-11-28T01:04:22Z",
+        "updatedAt": "2026-11-27T19:04:18Z",
         "license": "MIT",
         "archived": false
       },
@@ -4059,8 +4059,8 @@
         "fullName": "Silentwarior112/GT3-PC-ENHANCED",
         "url": "https://github.com/Silentwarior112/GT3-PC-ENHANCED",
         "description": "Gran Turismo 3 Decompiled, ported to Windows, and enhanced.",
-        "stars": 286,
-        "forks": 12,
+        "stars": 288,
+        "forks": 13,
         "openIssues": 23,
         "language": "C++",
         "owner": {
@@ -4071,30 +4071,8 @@
         "topics": [],
         "createdAt": "2026-10-25T14:39:17Z",
         "pushedAt": "2026-11-24T04:46:23Z",
-        "updatedAt": "2026-11-27T07:50:33Z",
+        "updatedAt": "2026-11-27T21:44:02Z",
         "license": null,
-        "archived": false
-      },
-      {
-        "id": 1419705266,
-        "name": "hw-harness",
-        "fullName": "cschalle/hw-harness",
-        "url": "https://github.com/cschalle/hw-harness",
-        "description": "Small set of tools for helping with reverse engineering Linux drivers",
-        "stars": 259,
-        "forks": 22,
-        "openIssues": 0,
-        "language": "Shell",
-        "owner": {
-          "login": "cschalle",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/21689162?v=4",
-          "url": "https://github.com/cschalle"
-        },
-        "topics": [],
-        "createdAt": "2026-10-14T19:06:12Z",
-        "pushedAt": "2026-10-14T19:16:10Z",
-        "updatedAt": "2026-11-26T04:18:21Z",
-        "license": "MIT",
         "archived": false
       },
       {
@@ -4103,9 +4081,9 @@
         "fullName": "v3nomtech/infosec-cert-black-friday-2026",
         "url": "https://github.com/v3nomtech/infosec-cert-black-friday-2026",
         "description": "🛡️  Black Friday & Cyber Monday 2026 deals on cybersecurity certifications, exam vouchers, training & hacking labs: OSCP+, CEH, CISSP, CRTP, HTB, TryHackMe & more. Statuses refresh automatically, no affiliate links, PRs welcome.",
-        "stars": 209,
-        "forks": 32,
-        "openIssues": 14,
+        "stars": 219,
+        "forks": 34,
+        "openIssues": 11,
         "language": "Python",
         "owner": {
           "login": "v3nomtech",
@@ -4114,8 +4092,8 @@
         },
         "topics": [],
         "createdAt": "2026-11-16T07:51:34Z",
-        "pushedAt": "2026-11-27T07:04:12Z",
-        "updatedAt": "2026-11-27T10:25:05Z",
+        "pushedAt": "2026-11-28T06:38:47Z",
+        "updatedAt": "2026-11-28T08:24:48Z",
         "license": "NOASSERTION",
         "archived": false
       },
@@ -4125,9 +4103,9 @@
         "fullName": "spacestate1/albw-native",
         "url": "https://github.com/spacestate1/albw-native",
         "description": "Native Linux port of A Link Between Worlds built from decompiled code (bring your own ROM; no game data included)",
-        "stars": 203,
+        "stars": 204,
         "forks": 11,
-        "openIssues": 6,
+        "openIssues": 7,
         "language": "C",
         "owner": {
           "login": "spacestate1",
@@ -4137,7 +4115,7 @@
         "topics": [],
         "createdAt": "2026-11-19T03:43:34Z",
         "pushedAt": "2026-11-27T02:13:12Z",
-        "updatedAt": "2026-11-27T06:23:01Z",
+        "updatedAt": "2026-11-28T01:04:53Z",
         "license": "MIT",
         "archived": false
       },
@@ -4147,8 +4125,8 @@
         "fullName": "duwqijlk/browser-capture",
         "url": "https://github.com/duwqijlk/browser-capture",
         "description": "Zero-dependency browser CDP + stealth Hook capture & reverse-engineering AI Skill / CLI for BitBrowser, AdsPower, and Chrome/VisibleV8",
-        "stars": 199,
-        "forks": 107,
+        "stars": 200,
+        "forks": 108,
         "openIssues": 0,
         "language": "JavaScript",
         "owner": {
@@ -4169,7 +4147,7 @@
         ],
         "createdAt": "2026-11-23T08:19:43Z",
         "pushedAt": "2026-11-23T08:19:50Z",
-        "updatedAt": "2026-11-26T10:41:35Z",
+        "updatedAt": "2026-11-28T02:33:11Z",
         "license": "MIT",
         "archived": false
       },
@@ -4209,8 +4187,8 @@
         "fullName": "benjiyaya/ComfyUI-ReaVideoBreakdown",
         "url": "https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown",
         "description": "Shot-by-shot video reverse engineering for ComfyUI — rea-video style breakdowns (VIDEO.md) using the native VLM text encoder",
-        "stars": 164,
-        "forks": 21,
+        "stars": 171,
+        "forks": 22,
         "openIssues": 2,
         "language": "Python",
         "owner": {
@@ -4229,7 +4207,7 @@
         ],
         "createdAt": "2026-11-22T11:24:02Z",
         "pushedAt": "2026-11-24T11:31:25Z",
-        "updatedAt": "2026-11-27T08:24:51Z",
+        "updatedAt": "2026-11-28T08:35:06Z",
         "license": "MIT",
         "archived": false
       },
@@ -4261,7 +4239,7 @@
         "fullName": "chiikabu/lunar-for-roblox-decompiled",
         "url": "https://github.com/chiikabu/lunar-for-roblox-decompiled",
         "description": "Decompiled Lunar for Roblox 1.0.16 - Electron app, NSIS installer and native DLLs",
-        "stars": 134,
+        "stars": 133,
         "forks": 16,
         "openIssues": 0,
         "language": "C",
@@ -4286,7 +4264,7 @@
         ],
         "createdAt": "2026-11-09T03:21:51Z",
         "pushedAt": "2026-11-09T09:28:37Z",
-        "updatedAt": "2026-11-27T01:05:20Z",
+        "updatedAt": "2026-11-27T11:56:35Z",
         "license": null,
         "archived": false
       },
@@ -4296,9 +4274,9 @@
         "fullName": "splashxmoon/friday-code",
         "url": "https://github.com/splashxmoon/friday-code",
         "description": "One app for all your coding agents: Claude Code, Codex, Cursor and 15 more, on the subscriptions you already pay for. Run them side by side, or let them split a job and review each other's work. Free, open source.",
-        "stars": 127,
-        "forks": 26,
-        "openIssues": 6,
+        "stars": 132,
+        "forks": 27,
+        "openIssues": 8,
         "language": "TypeScript",
         "owner": {
           "login": "splashxmoon",
@@ -4306,6 +4284,7 @@
           "url": "https://github.com/splashxmoon"
         },
         "topics": [
+          "ade",
           "agent-orchestration",
           "agentic-coding",
           "ai-agents",
@@ -4316,7 +4295,6 @@
           "cursor",
           "desktop-app",
           "developer-tools",
-          "gemini-cli",
           "github-copilot",
           "ide",
           "mcp",
@@ -4329,7 +4307,7 @@
         ],
         "createdAt": "2026-10-26T04:31:26Z",
         "pushedAt": "2026-11-27T02:40:52Z",
-        "updatedAt": "2026-11-27T06:31:47Z",
+        "updatedAt": "2026-11-28T00:35:14Z",
         "license": "MIT",
         "archived": false
       },
@@ -4339,7 +4317,7 @@
         "fullName": "Mcsd7/ReaDroid",
         "url": "https://github.com/Mcsd7/ReaDroid",
         "description": "Android APK reverse engineering toolkit for Termux — no root required.",
-        "stars": 115,
+        "stars": 116,
         "forks": 37,
         "openIssues": 7,
         "language": "Python",
@@ -4351,7 +4329,7 @@
         "topics": [],
         "createdAt": "2026-10-16T20:26:13Z",
         "pushedAt": "2026-10-26T21:16:42Z",
-        "updatedAt": "2026-11-23T11:45:22Z",
+        "updatedAt": "2026-11-28T02:17:58Z",
         "license": "MIT",
         "archived": false
       },
@@ -4361,7 +4339,7 @@
         "fullName": "lqvp/google-ai-pro-2y",
         "url": "https://github.com/lqvp/google-ai-pro-2y",
         "description": "Google AI Pro (5TB) の無料トライアルを Play 課金経由で取得し、6ヶ月オファーを重ねて最長2年にするスクリプト（Android 14+/Frida 17 対応）",
-        "stars": 107,
+        "stars": 111,
         "forks": 17,
         "openIssues": 0,
         "language": "JavaScript",
@@ -4373,8 +4351,42 @@
         "topics": [],
         "createdAt": "2026-11-18T18:05:17Z",
         "pushedAt": "2026-11-25T02:24:17Z",
-        "updatedAt": "2026-11-27T01:10:16Z",
+        "updatedAt": "2026-11-28T10:05:19Z",
         "license": null,
+        "archived": false
+      },
+      {
+        "id": 1457217822,
+        "name": "revscope",
+        "fullName": "brunnojob/revscope",
+        "url": "https://github.com/brunnojob/revscope",
+        "description": "A searchable, community-curated field guide to reverse engineering tools, workflows, and authorized analysis.",
+        "stars": 105,
+        "forks": 0,
+        "openIssues": 3,
+        "language": "JavaScript",
+        "owner": {
+          "login": "brunnojob",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/169157603?v=4",
+          "url": "https://github.com/brunnojob"
+        },
+        "topics": [
+          "android-security",
+          "binary-analysis",
+          "cybersecurity",
+          "digital-forensics",
+          "firmware-analysis",
+          "open-source",
+          "reverse-engineering",
+          "reverse-engineering-tools",
+          "security-research",
+          "static-analysis",
+          "tool-catalog"
+        ],
+        "createdAt": "2026-11-13T23:53:57Z",
+        "pushedAt": "2026-11-23T19:41:31Z",
+        "updatedAt": "2026-11-27T11:04:56Z",
+        "license": "MIT",
         "archived": false
       },
       {
@@ -4400,40 +4412,6 @@
         "archived": false
       },
       {
-        "id": 1457217822,
-        "name": "revscope",
-        "fullName": "brunnojob/revscope",
-        "url": "https://github.com/brunnojob/revscope",
-        "description": "A searchable, community-curated field guide to reverse engineering tools, workflows, and authorized analysis.",
-        "stars": 104,
-        "forks": 0,
-        "openIssues": 3,
-        "language": "JavaScript",
-        "owner": {
-          "login": "brunnojob",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/169157603?v=4",
-          "url": "https://github.com/brunnojob"
-        },
-        "topics": [
-          "android-security",
-          "binary-analysis",
-          "cybersecurity",
-          "digital-forensics",
-          "firmware-analysis",
-          "open-source",
-          "reverse-engineering",
-          "reverse-engineering-tools",
-          "security-research",
-          "static-analysis",
-          "tool-catalog"
-        ],
-        "createdAt": "2026-11-13T23:53:57Z",
-        "pushedAt": "2026-11-23T19:41:31Z",
-        "updatedAt": "2026-11-27T10:43:24Z",
-        "license": "MIT",
-        "archived": false
-      },
-      {
         "id": 1421694537,
         "name": "polyend-tracker-re",
         "fullName": "sandlbn/polyend-tracker-re",
@@ -4450,7 +4428,7 @@
         },
         "topics": [],
         "createdAt": "2026-10-16T05:34:11Z",
-        "pushedAt": "2026-11-25T07:36:27Z",
+        "pushedAt": "2026-11-27T17:13:59Z",
         "updatedAt": "2026-11-21T23:30:12Z",
         "license": "Apache-2.0",
         "archived": false
@@ -4481,7 +4459,7 @@
           "trial-version"
         ],
         "createdAt": "2026-11-10T19:46:29Z",
-        "pushedAt": "2026-11-27T04:39:10Z",
+        "pushedAt": "2026-11-28T09:06:25Z",
         "updatedAt": "2026-11-19T13:44:56Z",
         "license": "MIT",
         "archived": false
@@ -4509,6 +4487,28 @@
         "archived": false
       },
       {
+        "id": 1453221780,
+        "name": "TsukiREbuild",
+        "fullName": "waifwu/TsukiREbuild",
+        "url": "https://github.com/waifwu/TsukiREbuild",
+        "description": "Tsukihime remake decompiled and rebuilt for web, windows and android",
+        "stars": 88,
+        "forks": 14,
+        "openIssues": 2,
+        "language": "JavaScript",
+        "owner": {
+          "login": "waifwu",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/90102741?v=4",
+          "url": "https://github.com/waifwu"
+        },
+        "topics": [],
+        "createdAt": "2026-11-10T21:41:25Z",
+        "pushedAt": "2026-11-26T00:12:50Z",
+        "updatedAt": "2026-11-27T18:04:29Z",
+        "license": null,
+        "archived": false
+      },
+      {
         "id": 1429973506,
         "name": "vesper",
         "fullName": "Wtrwx/vesper",
@@ -4531,34 +4531,12 @@
         "archived": false
       },
       {
-        "id": 1453221780,
-        "name": "TsukiREbuild",
-        "fullName": "waifwu/TsukiREbuild",
-        "url": "https://github.com/waifwu/TsukiREbuild",
-        "description": "Tsukihime remake decompiled and rebuilt for web, windows and android",
-        "stars": 85,
-        "forks": 13,
-        "openIssues": 3,
-        "language": "JavaScript",
-        "owner": {
-          "login": "waifwu",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/90102741?v=4",
-          "url": "https://github.com/waifwu"
-        },
-        "topics": [],
-        "createdAt": "2026-11-10T21:41:25Z",
-        "pushedAt": "2026-11-26T00:12:50Z",
-        "updatedAt": "2026-11-27T09:39:26Z",
-        "license": null,
-        "archived": false
-      },
-      {
         "id": 1443477314,
         "name": "Antirea",
         "fullName": "diamondrubinny/Antirea",
         "url": "https://github.com/diamondrubinny/Antirea",
         "description": "Drop-in anti reverse-engineering toolkit: detect, deceive (honeypot) and disrupt analysis tools (incl. CDP/REA), a multi-language control panel with an AI advisor, and server-side execution that keeps proprietary logic off the client.",
-        "stars": 84,
+        "stars": 83,
         "forks": 0,
         "openIssues": 2,
         "language": "JavaScript",
@@ -4580,7 +4558,7 @@
         ],
         "createdAt": "2026-11-02T20:56:27Z",
         "pushedAt": "2026-11-25T17:49:06Z",
-        "updatedAt": "2026-11-26T09:51:00Z",
+        "updatedAt": "2026-11-27T14:12:45Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -4604,6 +4582,28 @@
         "pushedAt": "2026-10-26T14:53:35Z",
         "updatedAt": "2026-11-24T03:40:34Z",
         "license": "MIT",
+        "archived": false
+      },
+      {
+        "id": 1445451342,
+        "name": "NETWORKWALKS-WIRESHARK-SOC-LABS",
+        "fullName": "ambrose-cpu/NETWORKWALKS-WIRESHARK-SOC-LABS",
+        "url": "https://github.com/ambrose-cpu/NETWORKWALKS-WIRESHARK-SOC-LABS",
+        "description": "Hands-on Wireshark SOC labs completed during the Networkwalks Cybersecurity Internship, covering network traffic analysis, TCP stream investigation, HTTP credential exposure, brute-force detection, attacker identification, and VoIP security analysis.",
+        "stars": 76,
+        "forks": 1,
+        "openIssues": 0,
+        "language": "Other",
+        "owner": {
+          "login": "ambrose-cpu",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/202402555?v=4",
+          "url": "https://github.com/ambrose-cpu"
+        },
+        "topics": [],
+        "createdAt": "2026-11-04T09:54:09Z",
+        "pushedAt": "2026-11-04T10:46:33Z",
+        "updatedAt": "2026-11-27T19:13:23Z",
+        "license": null,
         "archived": false
       },
       {
@@ -4634,13 +4634,13 @@
         "archived": false
       },
       {
-        "id": 1445451342,
-        "name": "NETWORKWALKS-WIRESHARK-SOC-LABS",
-        "fullName": "ambrose-cpu/NETWORKWALKS-WIRESHARK-SOC-LABS",
-        "url": "https://github.com/ambrose-cpu/NETWORKWALKS-WIRESHARK-SOC-LABS",
-        "description": "Hands-on Wireshark SOC labs completed during the Networkwalks Cybersecurity Internship, covering network traffic analysis, TCP stream investigation, HTTP credential exposure, brute-force detection, attacker identification, and VoIP security analysis.",
-        "stars": 74,
-        "forks": 1,
+        "id": 1439738262,
+        "name": "wireshark-network-traffic-analysis",
+        "fullName": "ambrose-cpu/wireshark-network-traffic-analysis",
+        "url": "https://github.com/ambrose-cpu/wireshark-network-traffic-analysis",
+        "description": "Beginner cybersecurity project focused on capturing and analysing network traffic using Wireshark on Kali Linux.",
+        "stars": 73,
+        "forks": 0,
         "openIssues": 0,
         "language": "Other",
         "owner": {
@@ -4649,9 +4649,9 @@
           "url": "https://github.com/ambrose-cpu"
         },
         "topics": [],
-        "createdAt": "2026-11-04T09:54:09Z",
-        "pushedAt": "2026-11-04T10:46:33Z",
-        "updatedAt": "2026-11-14T11:43:00Z",
+        "createdAt": "2026-10-30T13:04:11Z",
+        "pushedAt": "2026-10-30T13:17:08Z",
+        "updatedAt": "2026-11-27T19:13:29Z",
         "license": null,
         "archived": false
       },
@@ -4686,93 +4686,12 @@
         "archived": false
       },
       {
-        "id": 1439738262,
-        "name": "wireshark-network-traffic-analysis",
-        "fullName": "ambrose-cpu/wireshark-network-traffic-analysis",
-        "url": "https://github.com/ambrose-cpu/wireshark-network-traffic-analysis",
-        "description": "Beginner cybersecurity project focused on capturing and analysing network traffic using Wireshark on Kali Linux.",
-        "stars": 71,
-        "forks": 0,
-        "openIssues": 0,
-        "language": "Other",
-        "owner": {
-          "login": "ambrose-cpu",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/202402555?v=4",
-          "url": "https://github.com/ambrose-cpu"
-        },
-        "topics": [],
-        "createdAt": "2026-10-30T13:04:11Z",
-        "pushedAt": "2026-10-30T13:17:08Z",
-        "updatedAt": "2026-11-12T10:25:10Z",
-        "license": null,
-        "archived": false
-      },
-      {
-        "id": 1418382835,
-        "name": "html-disasm",
-        "fullName": "MarketKernel/html-disasm",
-        "url": "https://github.com/MarketKernel/html-disasm",
-        "description": "Offline disassembler for ARM64, ARM32, x86-64, x86 (32-bit), WebAssembly, .NET (CIL), and Java bytecode. Supports Mach-O, ELF, PE, APK, and IPA files from macOS, iOS, Linux, Android, and Windows. Runs entirely in your browser from a single HTML file. No installation, no internet connection, no file uploads.",
-        "stars": 68,
-        "forks": 7,
-        "openIssues": 0,
-        "language": "TypeScript",
-        "owner": {
-          "login": "MarketKernel",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/20497328?v=4",
-          "url": "https://github.com/MarketKernel"
-        },
-        "topics": [],
-        "createdAt": "2026-10-14T04:54:27Z",
-        "pushedAt": "2026-10-20T06:07:11Z",
-        "updatedAt": "2026-11-26T07:36:34Z",
-        "license": "MIT",
-        "archived": false
-      },
-      {
-        "id": 1419318464,
-        "name": "Malvex",
-        "fullName": "JoasASantos/Malvex",
-        "url": "https://github.com/JoasASantos/Malvex",
-        "description": "AI-driven malware analysis framework with 30+ integrated tools, web REPL, and MCP server",
-        "stars": 65,
-        "forks": 10,
-        "openIssues": 0,
-        "language": "Rust",
-        "owner": {
-          "login": "JoasASantos",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/34966120?v=4",
-          "url": "https://github.com/JoasASantos"
-        },
-        "topics": [
-          "ai",
-          "cybersecurity",
-          "dynamic-analysis",
-          "incident-response",
-          "malware",
-          "malware-analysis",
-          "mcp",
-          "repl",
-          "reverse-engineering",
-          "rust",
-          "security-tools",
-          "static-analysis",
-          "threat-intelligence",
-          "yara"
-        ],
-        "createdAt": "2026-10-14T15:49:55Z",
-        "pushedAt": "2026-10-16T04:21:03Z",
-        "updatedAt": "2026-11-27T05:53:26Z",
-        "license": null,
-        "archived": false
-      },
-      {
         "id": 1421113223,
         "name": "paranoia",
         "fullName": "Altumptic/paranoia",
         "url": "https://github.com/Altumptic/paranoia",
         "description": "Open reverse engineering — PE/ELF/Mach-O, x86/x64/AArch64, graphs, pseudocode. Rust engine, no network. Desktop · CLI · browser.",
-        "stars": 64,
+        "stars": 65,
         "forks": 7,
         "openIssues": 8,
         "language": "Rust",
@@ -4794,7 +4713,7 @@
         ],
         "createdAt": "2026-10-15T17:38:01Z",
         "pushedAt": "2026-11-26T09:25:36Z",
-        "updatedAt": "2026-11-22T11:04:27Z",
+        "updatedAt": "2026-11-27T15:46:06Z",
         "license": "Apache-2.0",
         "archived": false
       },
@@ -4805,8 +4724,8 @@
         "url": "https://github.com/lalalune/hyperliquid-source",
         "description": "Independent Hyperliquid reconstruction research: verified binary evidence, pinned source references, and reproducible static analysis.",
         "stars": 62,
-        "forks": 75,
-        "openIssues": 24,
+        "forks": 76,
+        "openIssues": 689,
         "language": "Python",
         "owner": {
           "login": "lalalune",
@@ -4815,38 +4734,9 @@
         },
         "topics": [],
         "createdAt": "2026-10-28T10:26:04Z",
-        "pushedAt": "2026-11-27T10:31:56Z",
+        "pushedAt": "2026-11-28T03:44:53Z",
         "updatedAt": "2026-11-24T10:04:38Z",
         "license": "MIT",
-        "archived": false
-      },
-      {
-        "id": 1442621961,
-        "name": "mac-black-friday",
-        "fullName": "longseespace/mac-black-friday",
-        "url": "https://github.com/longseespace/mac-black-friday",
-        "description": "Hand-picked Black Friday and Cyber Monday deals on Mac, iPhone and iPad apps. Add yours with a pull request.",
-        "stars": 52,
-        "forks": 181,
-        "openIssues": 28,
-        "language": "JavaScript",
-        "owner": {
-          "login": "longseespace",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/187720?v=4",
-          "url": "https://github.com/longseespace"
-        },
-        "topics": [
-          "blackfriday",
-          "blackfriday-2026",
-          "blackfridaysales",
-          "ios",
-          "mac",
-          "macos"
-        ],
-        "createdAt": "2026-11-02T07:02:35Z",
-        "pushedAt": "2026-11-27T06:53:35Z",
-        "updatedAt": "2026-11-27T05:13:11Z",
-        "license": null,
         "archived": false
       },
       {
@@ -4855,7 +4745,7 @@
         "fullName": "nicolvus/a6000-fw-decomp",
         "url": "https://github.com/nicolvus/a6000-fw-decomp",
         "description": "Ingeniería inversa del firmware Sony A6000: hallazgos, trazas REA/Ghidra, código de análisis y reglas de agentes",
-        "stars": 52,
+        "stars": 56,
         "forks": 1,
         "openIssues": 1,
         "language": "C",
@@ -4866,31 +4756,9 @@
         },
         "topics": [],
         "createdAt": "2026-10-20T00:17:30Z",
-        "pushedAt": "2026-11-27T01:06:15Z",
-        "updatedAt": "2026-11-26T21:09:53Z",
+        "pushedAt": "2026-11-28T05:34:43Z",
+        "updatedAt": "2026-11-28T03:01:38Z",
         "license": "NOASSERTION",
-        "archived": false
-      },
-      {
-        "id": 1432338175,
-        "name": "apk-decompiler-pro",
-        "fullName": "ameermuawiya/apk-decompiler-pro",
-        "url": "https://github.com/ameermuawiya/apk-decompiler-pro",
-        "description": "APK Decompiler Pro is a modern, open-source Android decompiler for inspecting APK, APKS, JAR, DEX, and ODEX files. Decompile and explore Java, XML, and Smali code with multiple powerful engines and a Material 3 interface.",
-        "stars": 51,
-        "forks": 3,
-        "openIssues": 1,
-        "language": "Kotlin",
-        "owner": {
-          "login": "ameermuawiya",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/81509990?v=4",
-          "url": "https://github.com/ameermuawiya"
-        },
-        "topics": [],
-        "createdAt": "2026-10-24T15:48:16Z",
-        "pushedAt": "2026-10-24T16:18:07Z",
-        "updatedAt": "2026-11-26T18:19:32Z",
-        "license": "GPL-3.0",
         "archived": false
       },
       {
@@ -4899,9 +4767,9 @@
         "fullName": "smartworldarafath/REA_Skill",
         "url": "https://github.com/smartworldarafath/REA_Skill",
         "description": "REA (Reverse Engineer Anything) skills: 21 agent skills + 500 prompts for Claude Code, Codex, Cursor & Antigravity. Recover lost source code, decompile binaries/APKs, security audits.",
-        "stars": 51,
+        "stars": 55,
         "forks": 14,
-        "openIssues": 1,
+        "openIssues": 0,
         "language": "Python",
         "owner": {
           "login": "smartworldarafath",
@@ -4931,9 +4799,60 @@
           "windsurf"
         ],
         "createdAt": "2026-10-26T15:27:35Z",
-        "pushedAt": "2026-11-21T14:20:32Z",
-        "updatedAt": "2026-11-27T02:58:00Z",
+        "pushedAt": "2026-11-28T09:47:35Z",
+        "updatedAt": "2026-11-28T06:49:57Z",
         "license": "MIT",
+        "archived": false
+      },
+      {
+        "id": 1442621961,
+        "name": "mac-black-friday",
+        "fullName": "longseespace/mac-black-friday",
+        "url": "https://github.com/longseespace/mac-black-friday",
+        "description": "Hand-picked Black Friday and Cyber Monday deals on Mac, iPhone and iPad apps. Add yours with a pull request.",
+        "stars": 53,
+        "forks": 198,
+        "openIssues": 19,
+        "language": "JavaScript",
+        "owner": {
+          "login": "longseespace",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/187720?v=4",
+          "url": "https://github.com/longseespace"
+        },
+        "topics": [
+          "blackfriday",
+          "blackfriday-2026",
+          "blackfridaysales",
+          "ios",
+          "mac",
+          "macos"
+        ],
+        "createdAt": "2026-11-02T07:02:35Z",
+        "pushedAt": "2026-11-28T02:41:50Z",
+        "updatedAt": "2026-11-27T22:01:20Z",
+        "license": null,
+        "archived": false
+      },
+      {
+        "id": 1432338175,
+        "name": "apk-decompiler-pro",
+        "fullName": "ameermuawiya/apk-decompiler-pro",
+        "url": "https://github.com/ameermuawiya/apk-decompiler-pro",
+        "description": "APK Decompiler Pro is a modern, open-source Android decompiler for inspecting APK, APKS, JAR, DEX, and ODEX files. Decompile and explore Java, XML, and Smali code with multiple powerful engines and a Material 3 interface.",
+        "stars": 52,
+        "forks": 3,
+        "openIssues": 1,
+        "language": "Kotlin",
+        "owner": {
+          "login": "ameermuawiya",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/81509990?v=4",
+          "url": "https://github.com/ameermuawiya"
+        },
+        "topics": [],
+        "createdAt": "2026-10-24T15:48:16Z",
+        "pushedAt": "2026-10-24T16:18:07Z",
+        "updatedAt": "2026-11-27T17:46:13Z",
+        "license": "GPL-3.0",
         "archived": false
       },
       {
@@ -4966,41 +4885,126 @@
         "archived": false
       },
       {
-        "id": 1472345522,
-        "name": "GTA-6-PC-Version-Port-Reverse-Engineering-ai-emulator-gta6",
-        "fullName": "fqwfqwfqfa/GTA-6-PC-Version-Port-Reverse-Engineering-ai-emulator-gta6",
-        "url": "https://github.com/fqwfqwfqfa/GTA-6-PC-Version-Port-Reverse-Engineering-ai-emulator-gta6",
-        "description": "GTA 6 PC version port  reverse engineering | gta6 gta 6 gta VI",
-        "stars": 46,
-        "forks": 41,
-        "openIssues": 2,
-        "language": "Other",
+        "id": 1472504492,
+        "name": "dsh-no-telemetry",
+        "fullName": "scarletkc/dsh-no-telemetry",
+        "url": "https://github.com/scarletkc/dsh-no-telemetry",
+        "description": "Turn off DeepSeek Harness telemetry and session-log uploads, strip identity headers - with a sandboxed packet-capture verify script.",
+        "stars": 48,
+        "forks": 5,
+        "openIssues": 0,
+        "language": "JavaScript",
         "owner": {
-          "login": "fqwfqwfqfa",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/361305627?v=4",
-          "url": "https://github.com/fqwfqwfqfa"
+          "login": "scarletkc",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/50803289?v=4",
+          "url": "https://github.com/scarletkc"
         },
         "topics": [
-          "gta-6-asset-tools",
-          "gta-6-emulator",
-          "gta-6-pc-emulator",
-          "gta-6-pc-port",
-          "gta-6-pc-release",
-          "gta-6-reverse-engineering",
-          "gta-6-windows",
-          "gta6-2026",
-          "gta6-ai-emulator",
-          "gta6-emulator",
-          "gta6-modding",
-          "gta6-on-pc",
-          "gta6-pc",
-          "gta6-pc-port",
-          "gta6-pc-version",
-          "rage-engine"
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "privacy",
+          "telemetry"
         ],
-        "createdAt": "2026-11-25T21:12:42Z",
-        "pushedAt": "2026-11-25T21:12:57Z",
-        "updatedAt": "2026-11-27T06:24:57Z",
+        "createdAt": "2026-11-26T00:53:37Z",
+        "pushedAt": "2026-11-26T01:05:35Z",
+        "updatedAt": "2026-11-27T18:21:44Z",
+        "license": "MIT",
+        "archived": false
+      },
+      {
+        "id": 1452854117,
+        "name": "antigravity-android",
+        "fullName": "Yhoanes/antigravity-android",
+        "url": "https://github.com/Yhoanes/antigravity-android",
+        "description": "Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Reverse-Engineering APK (Bionic/Rust agy-box, Ghidra 12.1.4, Live Voice & Smart Marketplace)",
+        "stars": 46,
+        "forks": 12,
+        "openIssues": 1,
+        "language": "JavaScript",
+        "owner": {
+          "login": "Yhoanes",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/142276315?v=4",
+          "url": "https://github.com/Yhoanes"
+        },
+        "topics": [
+          "aarch64",
+          "agentic-ai",
+          "agy",
+          "android",
+          "antigravity",
+          "antigravity-cli",
+          "antigravity-ide",
+          "arm64",
+          "bionic",
+          "coding-agent",
+          "gemini",
+          "ghidra",
+          "google-antigravity",
+          "mcp",
+          "mobile-ide",
+          "reverse-engineering",
+          "rust",
+          "shizuku",
+          "termux",
+          "voice-ai"
+        ],
+        "createdAt": "2026-11-10T15:38:30Z",
+        "pushedAt": "2026-11-27T17:00:22Z",
+        "updatedAt": "2026-11-28T10:06:49Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      {
+        "id": 1426595621,
+        "name": "ShaderRipper",
+        "fullName": "StArraySharp/ShaderRipper",
+        "url": "https://github.com/StArraySharp/ShaderRipper",
+        "description": "Unity shader decompiler — rebuilds DXBC/GLSL into readable ShaderLab",
+        "stars": 46,
+        "forks": 11,
+        "openIssues": 2,
+        "language": "C#",
+        "owner": {
+          "login": "StArraySharp",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/85400103?v=4",
+          "url": "https://github.com/StArraySharp"
+        },
+        "topics": [
+          "d3d11",
+          "glsl",
+          "glsl-shader",
+          "glsl-shaders",
+          "shaderlab",
+          "shaders",
+          "unity",
+          "unity3d"
+        ],
+        "createdAt": "2026-10-20T06:26:28Z",
+        "pushedAt": "2026-11-26T07:23:31Z",
+        "updatedAt": "2026-11-28T05:10:12Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      {
+        "id": 1439602255,
+        "name": "Moon",
+        "fullName": "StylesFoundation/Moon",
+        "url": "https://github.com/StylesFoundation/Moon",
+        "description": "Reverse engineering for Moon 4.0",
+        "stars": 45,
+        "forks": 8,
+        "openIssues": 1,
+        "language": "Java",
+        "owner": {
+          "login": "StylesFoundation",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150197396?v=4",
+          "url": "https://github.com/StylesFoundation"
+        },
+        "topics": [],
+        "createdAt": "2026-10-30T10:50:28Z",
+        "pushedAt": "2026-10-31T05:44:40Z",
+        "updatedAt": "2026-11-26T01:38:33Z",
         "license": null,
         "archived": false
       }
@@ -5014,8 +5018,8 @@
       "fullName": "The-Art-of-Hacking/h4cker",
       "url": "https://github.com/The-Art-of-Hacking/h4cker",
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
-      "stars": 30405,
-      "forks": 5489,
+      "stars": 30414,
+      "forks": 5488,
       "openIssues": 6,
       "language": "Jupyter Notebook",
       "owner": {
@@ -5047,7 +5051,7 @@
       ],
       "createdAt": "2017-06-19T17:11:19Z",
       "pushedAt": "2026-11-17T16:57:37Z",
-      "updatedAt": "2026-11-27T10:44:02Z",
+      "updatedAt": "2026-11-28T04:35:14Z",
       "license": "MIT",
       "archived": false,
       "_verified": true,
@@ -5059,7 +5063,7 @@
       "fullName": "wistbean/learn_python3_spider",
       "url": "https://github.com/wistbean/learn_python3_spider",
       "description": "python爬虫教程系列、从0到1学习python爬虫，包括浏览器抓包，手机APP抓包，如 fiddler、mitmproxy，各种爬虫涉及的模块的使用，如：requests、beautifulSoup、selenium、appium、scrapy等，以及IP代理，验证码识别，Mysql，MongoDB数据库的python使用，多线程多进程爬虫的使用，css 爬虫加密逆向破解，JS爬虫逆向，分布式爬虫，爬虫项目实战实例等",
-      "stars": 22323,
+      "stars": 22326,
       "forks": 3918,
       "openIssues": 44,
       "language": "Python",
@@ -5075,7 +5079,7 @@
       ],
       "createdAt": "2019-04-02T20:19:54Z",
       "pushedAt": "2026-10-12T08:00:26Z",
-      "updatedAt": "2026-11-27T09:25:43Z",
+      "updatedAt": "2026-11-28T06:39:11Z",
       "license": "MIT",
       "archived": false,
       "_verified": true,
@@ -5087,8 +5091,8 @@
       "fullName": "farhanashrafdev/90DaysOfCyberSecurity",
       "url": "https://github.com/farhanashrafdev/90DaysOfCyberSecurity",
       "description": "This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cybersecurity concepts and technologies. The plan is organized into daily tasks, covering topics such as Network+, Security+, Linux, Python, Traffic Analysis, Git, ELK, AWS, Azure, and Hacking. The repository also includes a `LEARN.md",
-      "stars": 21678,
-      "forks": 2580,
+      "stars": 21717,
+      "forks": 2587,
       "openIssues": 19,
       "language": "Other",
       "owner": {
@@ -5105,7 +5109,7 @@
       ],
       "createdAt": "2023-01-22T14:42:29Z",
       "pushedAt": "2026-09-06T13:02:09Z",
-      "updatedAt": "2026-11-27T10:42:03Z",
+      "updatedAt": "2026-11-28T09:43:56Z",
       "license": "MIT",
       "archived": false,
       "_verified": true,
@@ -5117,8 +5121,8 @@
       "fullName": "mytechnotalent/Reverse-Engineering",
       "url": "https://github.com/mytechnotalent/Reverse-Engineering",
       "description": "A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.",
-      "stars": 15271,
-      "forks": 1702,
+      "stars": 15275,
+      "forks": 1703,
       "openIssues": 0,
       "language": "Assembly",
       "owner": {
@@ -5149,8 +5153,8 @@
         "x86"
       ],
       "createdAt": "2020-02-14T12:53:45Z",
-      "pushedAt": "2026-11-26T13:50:07Z",
-      "updatedAt": "2026-11-27T07:50:49Z",
+      "pushedAt": "2026-11-27T14:34:42Z",
+      "updatedAt": "2026-11-28T03:58:29Z",
       "license": "Apache-2.0",
       "archived": false,
       "_verified": true,
@@ -5163,7 +5167,7 @@
       "url": "https://github.com/rshipp/awesome-malware-analysis",
       "description": "Defund the Police.",
       "stars": 14476,
-      "forks": 2700,
+      "forks": 2701,
       "openIssues": 25,
       "language": "Other",
       "owner": {
@@ -5194,7 +5198,7 @@
       ],
       "createdAt": "2015-05-09T03:39:28Z",
       "pushedAt": "2024-06-07T05:09:47Z",
-      "updatedAt": "2026-11-27T03:29:05Z",
+      "updatedAt": "2026-11-28T01:51:50Z",
       "license": "NOASSERTION",
       "archived": false,
       "_verified": true,
@@ -5206,7 +5210,7 @@
       "fullName": "wtsxDev/reverse-engineering",
       "url": "https://github.com/wtsxDev/reverse-engineering",
       "description": "List of awesome reverse engineering resources",
-      "stars": 10833,
+      "stars": 10832,
       "forks": 1233,
       "openIssues": 39,
       "language": "Other",
@@ -5218,7 +5222,7 @@
       "topics": [],
       "createdAt": "2017-01-15T15:58:21Z",
       "pushedAt": "2023-07-29T08:23:45Z",
-      "updatedAt": "2026-11-27T04:58:32Z",
+      "updatedAt": "2026-11-27T11:40:09Z",
       "license": null,
       "archived": false,
       "_verified": true,
@@ -5230,7 +5234,7 @@
       "fullName": "friuns2/BlackFriday-GPTs-Prompts",
       "url": "https://github.com/friuns2/BlackFriday-GPTs-Prompts",
       "description": "List of free GPTs that doesn't require plus subscription ",
-      "stars": 9922,
+      "stars": 9924,
       "forks": 1391,
       "openIssues": 222,
       "language": "Other",
@@ -5263,7 +5267,7 @@
       ],
       "createdAt": "2023-11-22T13:45:01Z",
       "pushedAt": "2026-03-18T02:09:18Z",
-      "updatedAt": "2026-11-27T04:38:16Z",
+      "updatedAt": "2026-11-28T03:32:52Z",
       "license": "MIT",
       "archived": false,
       "_verified": true,
@@ -5275,8 +5279,8 @@
       "fullName": "mandiant/flare-vm",
       "url": "https://github.com/mandiant/flare-vm",
       "description": "A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.",
-      "stars": 9374,
-      "forks": 1131,
+      "stars": 9373,
+      "forks": 1132,
       "openIssues": 29,
       "language": "PowerShell",
       "owner": {
@@ -5291,7 +5295,7 @@
       ],
       "createdAt": "2017-07-05T21:17:16Z",
       "pushedAt": "2026-10-07T14:43:37Z",
-      "updatedAt": "2026-11-27T03:44:53Z",
+      "updatedAt": "2026-11-27T18:08:44Z",
       "license": "Apache-2.0",
       "archived": false,
       "_verified": true,
@@ -5303,9 +5307,9 @@
       "fullName": "trungdq88/Awesome-Black-Friday-Cyber-Monday",
       "url": "https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday",
       "description": "Awesome apps, software, and SaaS deals on Black Friday.",
-      "stars": 7696,
-      "forks": 2189,
-      "openIssues": 75,
+      "stars": 7702,
+      "forks": 2239,
+      "openIssues": 70,
       "language": "Other",
       "owner": {
         "login": "trungdq88",
@@ -5314,8 +5318,8 @@
       },
       "topics": [],
       "createdAt": "2022-11-22T06:16:23Z",
-      "pushedAt": "2026-11-27T10:33:48Z",
-      "updatedAt": "2026-11-27T10:44:23Z",
+      "pushedAt": "2026-11-28T08:31:42Z",
+      "updatedAt": "2026-11-28T08:51:01Z",
       "license": null,
       "archived": false,
       "_verified": true,
@@ -5327,7 +5331,7 @@
       "fullName": "awesome-android-root/awesome-android-root",
       "url": "https://github.com/awesome-android-root/awesome-android-root",
       "description": "Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules & rooting guides",
-      "stars": 6350,
+      "stars": 6356,
       "forks": 410,
       "openIssues": 0,
       "language": "TypeScript",
@@ -5359,8 +5363,8 @@
         "xposed-module"
       ],
       "createdAt": "2024-07-22T17:30:07Z",
-      "pushedAt": "2026-11-27T05:36:10Z",
-      "updatedAt": "2026-11-27T03:40:50Z",
+      "pushedAt": "2026-11-28T08:46:29Z",
+      "updatedAt": "2026-11-28T09:05:35Z",
       "license": "MIT",
       "archived": false,
       "_verified": true,
@@ -5372,7 +5376,7 @@
       "fullName": "dsasmblr/game-hacking",
       "url": "https://github.com/dsasmblr/game-hacking",
       "description": "Tutorials, tools, and more as related to reverse engineering video games.",
-      "stars": 5662,
+      "stars": 5660,
       "forks": 701,
       "openIssues": 11,
       "language": "Other",
@@ -5388,7 +5392,7 @@
       ],
       "createdAt": "2017-12-10T16:54:46Z",
       "pushedAt": "2024-06-20T17:20:19Z",
-      "updatedAt": "2026-11-24T18:31:57Z",
+      "updatedAt": "2026-11-28T04:35:40Z",
       "license": "Unlicense",
       "archived": false,
       "_verified": true,
@@ -5400,7 +5404,7 @@
       "fullName": "alphaSeclab/awesome-reverse-engineering",
       "url": "https://github.com/alphaSeclab/awesome-reverse-engineering",
       "description": "Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iOS/IoT) And Every Aspect! (More than 3500 open source tools and 2300 posts&videos)",
-      "stars": 5229,
+      "stars": 5230,
       "forks": 925,
       "openIssues": 11,
       "language": "Other",
@@ -5431,7 +5435,7 @@
       ],
       "createdAt": "2019-12-10T05:45:37Z",
       "pushedAt": "2021-09-01T16:55:49Z",
-      "updatedAt": "2026-11-27T05:04:16Z",
+      "updatedAt": "2026-11-28T04:12:57Z",
       "license": null,
       "archived": false,
       "_verified": true,
@@ -5443,8 +5447,8 @@
       "fullName": "iosre/iOSAppReverseEngineering",
       "url": "https://github.com/iosre/iOSAppReverseEngineering",
       "description": "The world’s 1st book of very detailed iOS App reverse engineering skills :)",
-      "stars": 4486,
-      "forks": 470,
+      "stars": 4487,
+      "forks": 471,
       "openIssues": 7,
       "language": "Other",
       "owner": {
@@ -5455,7 +5459,7 @@
       "topics": [],
       "createdAt": "2015-09-12T07:03:51Z",
       "pushedAt": "2015-10-30T21:34:59Z",
-      "updatedAt": "2026-11-27T10:42:26Z",
+      "updatedAt": "2026-11-28T03:58:56Z",
       "license": "MIT",
       "archived": false,
       "_verified": true,
@@ -5491,7 +5495,7 @@
       "fullName": "Tyrrrz/YoutubeExplode",
       "url": "https://github.com/Tyrrrz/YoutubeExplode",
       "description": "Abstraction layer over YouTube's internal API",
-      "stars": 3762,
+      "stars": 3764,
       "forks": 603,
       "openIssues": 7,
       "language": "C#",
@@ -5512,7 +5516,7 @@
       ],
       "createdAt": "2016-08-09T09:59:54Z",
       "pushedAt": "2026-11-17T18:17:04Z",
-      "updatedAt": "2026-11-26T14:28:14Z",
+      "updatedAt": "2026-11-27T22:04:13Z",
       "license": "MIT",
       "archived": false,
       "_verified": false,
@@ -5524,9 +5528,9 @@
       "fullName": "reacher-z/Awesome-REA",
       "url": "https://github.com/reacher-z/Awesome-REA",
       "description": "Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, English and Chinese.",
-      "stars": 3625,
-      "forks": 563,
-      "openIssues": 1794,
+      "stars": 3682,
+      "forks": 567,
+      "openIssues": 1795,
       "language": "Python",
       "owner": {
         "login": "reacher-z",
@@ -5556,8 +5560,8 @@
         "web-reverse-engineering"
       ],
       "createdAt": "2026-10-16T00:42:04Z",
-      "pushedAt": "2026-11-27T09:27:59Z",
-      "updatedAt": "2026-11-27T10:41:56Z",
+      "pushedAt": "2026-11-28T09:26:32Z",
+      "updatedAt": "2026-11-28T10:05:18Z",
       "license": "MIT",
       "archived": false,
       "_verified": true,
@@ -5569,7 +5573,7 @@
       "fullName": "dweinstein/awesome-frida",
       "url": "https://github.com/dweinstein/awesome-frida",
       "description": "Awesome Frida - A curated list of Frida resources http://www.frida.re/ (https://github.com/frida/frida)",
-      "stars": 3570,
+      "stars": 3572,
       "forks": 372,
       "openIssues": 2,
       "language": "Other",
@@ -5589,7 +5593,7 @@
       ],
       "createdAt": "2016-05-09T15:00:34Z",
       "pushedAt": "2026-11-18T00:28:23Z",
-      "updatedAt": "2026-11-25T18:10:47Z",
+      "updatedAt": "2026-11-28T08:36:10Z",
       "license": "CC0-1.0",
       "archived": false,
       "_verified": true,
@@ -5634,7 +5638,7 @@
       ],
       "createdAt": "2015-04-02T20:51:50Z",
       "pushedAt": "2026-02-05T07:59:11Z",
-      "updatedAt": "2026-11-27T08:26:04Z",
+      "updatedAt": "2026-11-28T08:23:31Z",
       "license": "CC-BY-SA-4.0",
       "archived": false,
       "_verified": true,
@@ -5646,8 +5650,8 @@
       "fullName": "SubmitGame/awesome-decomp-games",
       "url": "https://github.com/SubmitGame/awesome-decomp-games",
       "description": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.",
-      "stars": 3228,
-      "forks": 175,
+      "stars": 3234,
+      "forks": 176,
       "openIssues": 59,
       "language": "Python",
       "owner": {
@@ -5665,8 +5669,8 @@
         "source-port"
       ],
       "createdAt": "2026-10-09T15:15:18Z",
-      "pushedAt": "2026-11-26T13:01:06Z",
-      "updatedAt": "2026-11-27T10:01:23Z",
+      "pushedAt": "2026-11-27T12:46:34Z",
+      "updatedAt": "2026-11-28T08:02:42Z",
       "license": "CC0-1.0",
       "archived": false,
       "_verified": false,
@@ -5712,7 +5716,7 @@
       "fullName": "user1342/Awesome-Android-Reverse-Engineering",
       "url": "https://github.com/user1342/Awesome-Android-Reverse-Engineering",
       "description": "A curated list of awesome Android Reverse Engineering training, resources, and tools.",
-      "stars": 2801,
+      "stars": 2802,
       "forks": 301,
       "openIssues": 11,
       "language": "Other",
@@ -5736,7 +5740,7 @@
       ],
       "createdAt": "2023-04-09T09:34:47Z",
       "pushedAt": "2025-07-08T11:52:39Z",
-      "updatedAt": "2026-11-27T08:46:31Z",
+      "updatedAt": "2026-11-28T03:59:08Z",
       "license": "MIT",
       "archived": false,
       "_verified": true,
@@ -5748,7 +5752,7 @@
       "fullName": "onethawt/reverseengineering-reading-list",
       "url": "https://github.com/onethawt/reverseengineering-reading-list",
       "description": "A list of Reverse Engineering articles, books, and papers",
-      "stars": 2765,
+      "stars": 2766,
       "forks": 349,
       "openIssues": 1,
       "language": "Other",
@@ -5760,32 +5764,8 @@
       "topics": [],
       "createdAt": "2015-09-16T00:43:54Z",
       "pushedAt": "2023-05-02T00:39:08Z",
-      "updatedAt": "2026-11-24T19:56:48Z",
+      "updatedAt": "2026-11-28T09:54:02Z",
       "license": null,
-      "archived": false,
-      "_verified": true,
-      "leg": "binary"
-    },
-    {
-      "id": 111565250,
-      "name": "Black-Friday-Deals",
-      "fullName": "mRs-/Black-Friday-Deals",
-      "url": "https://github.com/mRs-/Black-Friday-Deals",
-      "description": "Black Friday Deals for macOS / iOS Software & Books",
-      "stars": 2365,
-      "forks": 1126,
-      "openIssues": 4,
-      "language": "JavaScript",
-      "owner": {
-        "login": "mRs-",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/736421?v=4",
-        "url": "https://github.com/mRs-"
-      },
-      "topics": [],
-      "createdAt": "2017-11-21T15:15:30Z",
-      "pushedAt": "2026-11-27T10:01:22Z",
-      "updatedAt": "2026-11-27T02:18:09Z",
-      "license": "MIT",
       "archived": false,
       "_verified": true,
       "leg": "binary"
@@ -5796,8 +5776,8 @@
       "fullName": "morluto/awesome-reverse-engineering",
       "url": "https://github.com/morluto/awesome-reverse-engineering",
       "description": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.",
-      "stars": 2354,
-      "forks": 519,
+      "stars": 2367,
+      "forks": 521,
       "openIssues": 15,
       "language": "Python",
       "owner": {
@@ -5829,8 +5809,32 @@
       ],
       "createdAt": "2026-10-09T14:58:20Z",
       "pushedAt": "2026-11-15T08:05:46Z",
-      "updatedAt": "2026-11-27T10:11:18Z",
+      "updatedAt": "2026-11-28T09:12:06Z",
       "license": "CC0-1.0",
+      "archived": false,
+      "_verified": true,
+      "leg": "binary"
+    },
+    {
+      "id": 111565250,
+      "name": "Black-Friday-Deals",
+      "fullName": "mRs-/Black-Friday-Deals",
+      "url": "https://github.com/mRs-/Black-Friday-Deals",
+      "description": "Black Friday Deals for macOS / iOS Software & Books",
+      "stars": 2367,
+      "forks": 1164,
+      "openIssues": 9,
+      "language": "JavaScript",
+      "owner": {
+        "login": "mRs-",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/736421?v=4",
+        "url": "https://github.com/mRs-"
+      },
+      "topics": [],
+      "createdAt": "2017-11-21T15:15:30Z",
+      "pushedAt": "2026-11-28T08:25:51Z",
+      "updatedAt": "2026-11-28T01:46:42Z",
+      "license": "MIT",
       "archived": false,
       "_verified": true,
       "leg": "binary"
@@ -5862,7 +5866,7 @@
       ],
       "createdAt": "2020-09-20T04:47:25Z",
       "pushedAt": "2025-10-04T07:56:18Z",
-      "updatedAt": "2026-11-26T11:19:48Z",
+      "updatedAt": "2026-11-28T01:57:13Z",
       "license": null,
       "archived": false,
       "_verified": true,
@@ -5899,7 +5903,7 @@
       "url": "https://github.com/rootkit-io/awesome-malware-development",
       "description": "Curated resources for malware dev, reverse engineering, and defensive security research.",
       "stars": 1893,
-      "forks": 201,
+      "forks": 200,
       "openIssues": 0,
       "language": "Other",
       "owner": {
@@ -5926,9 +5930,9 @@
       "fullName": "scadastrangelove/awesome-ai-security-tools",
       "url": "https://github.com/scadastrangelove/awesome-ai-security-tools",
       "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
-      "stars": 1777,
-      "forks": 528,
-      "openIssues": 15,
+      "stars": 1782,
+      "forks": 533,
+      "openIssues": 19,
       "language": "Python",
       "owner": {
         "login": "scadastrangelove",
@@ -5946,7 +5950,7 @@
       ],
       "createdAt": "2026-05-27T12:52:20Z",
       "pushedAt": "2026-11-24T08:24:17Z",
-      "updatedAt": "2026-11-27T06:47:56Z",
+      "updatedAt": "2026-11-28T08:06:33Z",
       "license": "NOASSERTION",
       "archived": false,
       "_verified": true,
@@ -6015,7 +6019,7 @@
     },
     {
       "name": "Java",
-      "count": 26
+      "count": 27
     },
     {
       "name": "C++",
@@ -6026,32 +6030,32 @@
       "count": 14
     },
     {
+      "name": "JavaScript",
+      "count": 14
+    },
+    {
       "name": "Kotlin",
       "count": 13
     },
     {
-      "name": "JavaScript",
-      "count": 12
-    },
-    {
       "name": "Rust",
-      "count": 9
-    },
-    {
-      "name": "TypeScript",
       "count": 8
     },
     {
-      "name": "Shell",
+      "name": "TypeScript",
       "count": 7
     },
     {
-      "name": "Other",
+      "name": "Shell",
       "count": 6
     },
     {
+      "name": "Other",
+      "count": 5
+    },
+    {
       "name": "C#",
-      "count": 3
+      "count": 4
     },
     {
       "name": "HTML",
@@ -6083,21 +6087,21 @@
     }
   ],
   "stats": {
-    "uniqueRepos": 3992,
+    "uniqueRepos": 3986,
     "shownRepos": 148,
     "resourceLists": 30,
     "blockedOffTopic": 15
   },
   "alertThreshold": 1000,
   "insight": {
-    "generatedAt": "2026-11-27T10:48:43.877Z",
-    "date": "2026-11-27",
+    "generatedAt": "2026-11-28T10:15:22.370Z",
+    "date": "2026-11-28",
     "baseline": {
-      "date": "2026-11-20",
+      "date": "2026-11-21",
       "age": 7
     },
     "baseline24h": {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "age": 1
     },
     "rising7d": [
@@ -6111,11 +6115,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/60815510?v=4",
           "url": "https://github.com/JuneYaooo"
         },
-        "stars": 13830,
+        "stars": 14095,
         "language": "Python",
-        "delta": 2614,
+        "delta": 2561,
         "days": 7,
-        "perDay": 373.4,
+        "perDay": 365.9,
         "buckets": [
           "binary"
         ]
@@ -6130,11 +6134,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/137127051?v=4",
           "url": "https://github.com/qybaihe"
         },
-        "stars": 7036,
+        "stars": 7097,
         "language": "TypeScript",
-        "delta": 776,
+        "delta": 744,
         "days": 7,
-        "perDay": 110.9,
+        "perDay": 106.3,
         "buckets": [
           "binary",
           "protocol",
@@ -6151,11 +6155,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/11298292?v=4",
           "url": "https://github.com/NationalSecurityAgency"
         },
-        "stars": 101481,
+        "stars": 101552,
         "language": "Java",
-        "delta": 758,
+        "delta": 729,
         "days": 7,
-        "perDay": 108.3,
+        "perDay": 104.1,
         "buckets": [
           "binary"
         ]
@@ -6170,11 +6174,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/196724947?v=4",
           "url": "https://github.com/Jakeschincariol"
         },
-        "stars": 10779,
+        "stars": 10863,
         "language": "Python",
-        "delta": 726,
+        "delta": 685,
         "days": 7,
-        "perDay": 103.7,
+        "perDay": 97.9,
         "buckets": [
           "binary",
           "protocol"
@@ -6190,11 +6194,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/11882322?v=4",
           "url": "https://github.com/hoangsvit"
         },
-        "stars": 622,
+        "stars": 632,
         "language": "Python",
-        "delta": 510,
+        "delta": 389,
         "days": 7,
-        "perDay": 72.9,
+        "perDay": 55.6,
         "buckets": [
           "binary",
           "discovery"
@@ -6210,32 +6214,13 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/147215175?v=4",
           "url": "https://github.com/zhaoxuya520"
         },
-        "stars": 45324,
+        "stars": 45354,
         "language": "PowerShell",
-        "delta": 358,
+        "delta": 346,
         "days": 7,
-        "perDay": 51.1,
+        "perDay": 49.4,
         "buckets": [
           "binary"
-        ]
-      },
-      {
-        "fullName": "matthart1983/netwatch",
-        "name": "netwatch",
-        "url": "https://github.com/matthart1983/netwatch",
-        "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
-        "owner": {
-          "login": "matthart1983",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/13101478?v=4",
-          "url": "https://github.com/matthart1983"
-        },
-        "stars": 3831,
-        "language": "Rust",
-        "delta": 228,
-        "days": 7,
-        "perDay": 32.6,
-        "buckets": [
-          "protocol"
         ]
       },
       {
@@ -6248,11 +6233,30 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/7337301?v=4",
           "url": "https://github.com/topjohnwu"
         },
-        "stars": 64353,
+        "stars": 64372,
         "language": "Kotlin",
         "delta": 211,
         "days": 7,
         "perDay": 30.1,
+        "buckets": [
+          "protocol"
+        ]
+      },
+      {
+        "fullName": "matthart1983/netwatch",
+        "name": "netwatch",
+        "url": "https://github.com/matthart1983/netwatch",
+        "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
+        "owner": {
+          "login": "matthart1983",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/13101478?v=4",
+          "url": "https://github.com/matthart1983"
+        },
+        "stars": 3863,
+        "language": "Rust",
+        "delta": 207,
+        "days": 7,
+        "perDay": 29.6,
         "buckets": [
           "protocol"
         ]
@@ -6267,11 +6271,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/244082002?v=4",
           "url": "https://github.com/dansugc"
         },
-        "stars": 1191,
+        "stars": 1207,
         "language": "TypeScript",
-        "delta": 209,
+        "delta": 194,
         "days": 7,
-        "perDay": 29.9,
+        "perDay": 27.7,
         "buckets": [
           "binary"
         ]
@@ -6286,13 +6290,32 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/100347457?v=4",
           "url": "https://github.com/GyulyVGC"
         },
-        "stars": 43344,
+        "stars": 43369,
         "language": "Rust",
-        "delta": 191,
+        "delta": 194,
         "days": 7,
-        "perDay": 27.3,
+        "perDay": 27.7,
         "buckets": [
           "protocol"
+        ]
+      },
+      {
+        "fullName": "LunarXuan/image-prompt-reverse",
+        "name": "image-prompt-reverse",
+        "url": "https://github.com/LunarXuan/image-prompt-reverse",
+        "description": "高还原度图片反推提示词 Skill（整图复现 / 画风迁移 / 构图复用 / 成图修词）| High-fidelity AI image-to-prompt reverse-engineering Agent Skill.",
+        "owner": {
+          "login": "LunarXuan",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/297039733?v=4",
+          "url": "https://github.com/LunarXuan"
+        },
+        "stars": 1182,
+        "language": "Other",
+        "delta": 183,
+        "days": 7,
+        "perDay": 26.1,
+        "buckets": [
+          "binary"
         ]
       },
       {
@@ -6305,68 +6328,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/4073090?v=4",
           "url": "https://github.com/frida"
         },
-        "stars": 23035,
+        "stars": 23043,
         "language": "Meson",
-        "delta": 175,
+        "delta": 173,
         "days": 7,
-        "perDay": 25,
-        "buckets": [
-          "binary"
-        ]
-      },
-      {
-        "fullName": "Silentwarior112/GT3-PC-ENHANCED",
-        "name": "GT3-PC-ENHANCED",
-        "url": "https://github.com/Silentwarior112/GT3-PC-ENHANCED",
-        "description": "Gran Turismo 3 Decompiled, ported to Windows, and enhanced.",
-        "owner": {
-          "login": "Silentwarior112",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/131560105?v=4",
-          "url": "https://github.com/Silentwarior112"
-        },
-        "stars": 286,
-        "language": "C++",
-        "delta": 175,
-        "days": 7,
-        "perDay": 25,
-        "buckets": [
-          "discovery"
-        ]
-      },
-      {
-        "fullName": "LunarXuan/image-prompt-reverse",
-        "name": "image-prompt-reverse",
-        "url": "https://github.com/LunarXuan/image-prompt-reverse",
-        "description": "High-fidelity AI image prompt reverse-engineering skill for Codex",
-        "owner": {
-          "login": "LunarXuan",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/297039733?v=4",
-          "url": "https://github.com/LunarXuan"
-        },
-        "stars": 1138,
-        "language": "Other",
-        "delta": 148,
-        "days": 7,
-        "perDay": 21.1,
-        "buckets": [
-          "binary"
-        ]
-      },
-      {
-        "fullName": "ADWMC/helm-d",
-        "name": "helm-d",
-        "url": "https://github.com/ADWMC/helm-d",
-        "description": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）",
-        "owner": {
-          "login": "ADWMC",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/168635686?v=4",
-          "url": "https://github.com/ADWMC"
-        },
-        "stars": 1546,
-        "language": "JavaScript",
-        "delta": 143,
-        "days": 7,
-        "perDay": 20.4,
+        "perDay": 24.7,
         "buckets": [
           "binary"
         ]
@@ -6381,14 +6347,72 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/118523?v=4",
           "url": "https://github.com/skylot"
         },
-        "stars": 52051,
+        "stars": 52073,
         "language": "Java",
-        "delta": 140,
+        "delta": 151,
         "days": 7,
-        "perDay": 20,
+        "perDay": 21.6,
         "buckets": [
           "binary",
           "protocol"
+        ]
+      },
+      {
+        "fullName": "ADWMC/helm-d",
+        "name": "helm-d",
+        "url": "https://github.com/ADWMC/helm-d",
+        "description": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）",
+        "owner": {
+          "login": "ADWMC",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/168635686?v=4",
+          "url": "https://github.com/ADWMC"
+        },
+        "stars": 1559,
+        "language": "JavaScript",
+        "delta": 138,
+        "days": 7,
+        "perDay": 19.7,
+        "buckets": [
+          "binary"
+        ]
+      },
+      {
+        "fullName": "spacestate1/albw-native",
+        "name": "albw-native",
+        "url": "https://github.com/spacestate1/albw-native",
+        "description": "Native Linux port of A Link Between Worlds built from decompiled code (bring your own ROM; no game data included)",
+        "owner": {
+          "login": "spacestate1",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7908850?v=4",
+          "url": "https://github.com/spacestate1"
+        },
+        "stars": 204,
+        "language": "C",
+        "delta": 132,
+        "days": 7,
+        "perDay": 18.9,
+        "buckets": [
+          "discovery"
+        ]
+      },
+      {
+        "fullName": "v3nomtech/infosec-cert-black-friday-2026",
+        "name": "infosec-cert-black-friday-2026",
+        "url": "https://github.com/v3nomtech/infosec-cert-black-friday-2026",
+        "description": "🛡️  Black Friday & Cyber Monday 2026 deals on cybersecurity certifications, exam vouchers, training & hacking labs: OSCP+, CEH, CISSP, CRTP, HTB, TryHackMe & more. Statuses refresh automatically, no affiliate links, PRs welcome.",
+        "owner": {
+          "login": "v3nomtech",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/116312267?v=4",
+          "url": "https://github.com/v3nomtech"
+        },
+        "stars": 219,
+        "language": "Python",
+        "delta": 126,
+        "days": 7,
+        "perDay": 18,
+        "buckets": [
+          "binary",
+          "discovery"
         ]
       },
       {
@@ -6401,11 +6425,49 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/4652787?v=4",
           "url": "https://github.com/mitmproxy"
         },
-        "stars": 47228,
+        "stars": 47241,
         "language": "Python",
-        "delta": 126,
+        "delta": 124,
         "days": 7,
-        "perDay": 18,
+        "perDay": 17.7,
+        "buckets": [
+          "protocol"
+        ]
+      },
+      {
+        "fullName": "Silentwarior112/GT3-PC-ENHANCED",
+        "name": "GT3-PC-ENHANCED",
+        "url": "https://github.com/Silentwarior112/GT3-PC-ENHANCED",
+        "description": "Gran Turismo 3 Decompiled, ported to Windows, and enhanced.",
+        "owner": {
+          "login": "Silentwarior112",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/131560105?v=4",
+          "url": "https://github.com/Silentwarior112"
+        },
+        "stars": 288,
+        "language": "C++",
+        "delta": 113,
+        "days": 7,
+        "perDay": 16.1,
+        "buckets": [
+          "discovery"
+        ]
+      },
+      {
+        "fullName": "LSPosed/LSPosed",
+        "name": "LSPosed",
+        "url": "https://github.com/LSPosed/LSPosed",
+        "description": "LSPosed Framework",
+        "owner": {
+          "login": "LSPosed",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/75879071?v=4",
+          "url": "https://github.com/LSPosed"
+        },
+        "stars": 25691,
+        "language": "Java",
+        "delta": 112,
+        "days": 7,
+        "perDay": 16,
         "buckets": [
           "protocol"
         ]
@@ -6422,48 +6484,9 @@
         },
         "stars": 13357,
         "language": "Kotlin",
-        "delta": 124,
+        "delta": 112,
         "days": 7,
-        "perDay": 17.7,
-        "buckets": [
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "v3nomtech/infosec-cert-black-friday-2026",
-        "name": "infosec-cert-black-friday-2026",
-        "url": "https://github.com/v3nomtech/infosec-cert-black-friday-2026",
-        "description": "🛡️  Black Friday & Cyber Monday 2026 deals on cybersecurity certifications, exam vouchers, training & hacking labs: OSCP+, CEH, CISSP, CRTP, HTB, TryHackMe & more. Statuses refresh automatically, no affiliate links, PRs welcome.",
-        "owner": {
-          "login": "v3nomtech",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/116312267?v=4",
-          "url": "https://github.com/v3nomtech"
-        },
-        "stars": 209,
-        "language": "Python",
-        "delta": 123,
-        "days": 7,
-        "perDay": 17.6,
-        "buckets": [
-          "binary",
-          "discovery"
-        ]
-      },
-      {
-        "fullName": "LSPosed/LSPosed",
-        "name": "LSPosed",
-        "url": "https://github.com/LSPosed/LSPosed",
-        "description": "LSPosed Framework",
-        "owner": {
-          "login": "LSPosed",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/75879071?v=4",
-          "url": "https://github.com/LSPosed"
-        },
-        "stars": 25678,
-        "language": "Java",
-        "delta": 114,
-        "days": 7,
-        "perDay": 16.3,
+        "perDay": 16,
         "buckets": [
           "protocol"
         ]
@@ -6478,13 +6501,32 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/45714956?v=4",
           "url": "https://github.com/frknkrc44"
         },
-        "stars": 4308,
+        "stars": 4323,
         "language": "Kotlin",
-        "delta": 112,
+        "delta": 110,
         "days": 7,
-        "perDay": 16,
+        "perDay": 15.7,
         "buckets": [
           "protocol"
+        ]
+      },
+      {
+        "fullName": "rehan-remade/universal-modder",
+        "name": "universal-modder",
+        "url": "https://github.com/rehan-remade/universal-modder",
+        "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+        "owner": {
+          "login": "rehan-remade",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/173837546?v=4",
+          "url": "https://github.com/rehan-remade"
+        },
+        "stars": 9925,
+        "language": "Python",
+        "delta": 106,
+        "days": 7,
+        "perDay": 15.1,
+        "buckets": [
+          "binary"
         ]
       },
       {
@@ -6497,11 +6539,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/10835354?v=4",
           "url": "https://github.com/WerWolv"
         },
-        "stars": 56076,
+        "stars": 56084,
         "language": "C++",
-        "delta": 106,
+        "delta": 96,
         "days": 7,
-        "perDay": 15.1,
+        "perDay": 13.7,
         "buckets": [
           "binary"
         ]
@@ -6516,126 +6558,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/160208005?v=4",
           "url": "https://github.com/zexadev"
         },
-        "stars": 1058,
+        "stars": 1067,
         "language": "Go",
-        "delta": 102,
+        "delta": 95,
         "days": 7,
-        "perDay": 14.6,
-        "buckets": [
-          "binary"
-        ]
-      },
-      {
-        "fullName": "rehan-remade/universal-modder",
-        "name": "universal-modder",
-        "url": "https://github.com/rehan-remade/universal-modder",
-        "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-        "owner": {
-          "login": "rehan-remade",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/173837546?v=4",
-          "url": "https://github.com/rehan-remade"
-        },
-        "stars": 9903,
-        "language": "Python",
-        "delta": 100,
-        "days": 7,
-        "perDay": 14.3,
-        "buckets": [
-          "binary"
-        ]
-      },
-      {
-        "fullName": "iBotPeaches/Apktool",
-        "name": "Apktool",
-        "url": "https://github.com/iBotPeaches/Apktool",
-        "description": "A tool for reverse engineering Android apk files",
-        "owner": {
-          "login": "iBotPeaches",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/611784?v=4",
-          "url": "https://github.com/iBotPeaches"
-        },
-        "stars": 27392,
-        "language": "Java",
-        "delta": 92,
-        "days": 7,
-        "perDay": 13.1,
-        "buckets": [
-          "binary",
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "MobSF/Mobile-Security-Framework-MobSF",
-        "name": "Mobile-Security-Framework-MobSF",
-        "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
-        "description": "Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.",
-        "owner": {
-          "login": "MobSF",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/25052637?v=4",
-          "url": "https://github.com/MobSF"
-        },
-        "stars": 22364,
-        "language": "Python",
-        "delta": 90,
-        "days": 7,
-        "perDay": 12.9,
-        "buckets": [
-          "binary"
-        ]
-      },
-      {
-        "fullName": "LemonFace0309/charles-skills",
-        "name": "charles-skills",
-        "url": "https://github.com/LemonFace0309/charles-skills",
-        "description": "Skills for Claude Code and Codex: design craft, reel editing, quality-of-life helpers, and every skill from my reels",
-        "owner": {
-          "login": "LemonFace0309",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/65472533?v=4",
-          "url": "https://github.com/LemonFace0309"
-        },
-        "stars": 298,
-        "language": "JavaScript",
-        "delta": 90,
-        "days": 7,
-        "perDay": 12.9,
-        "buckets": [
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "bethington/ghidra-mcp",
-        "name": "ghidra-mcp",
-        "url": "https://github.com/bethington/ghidra-mcp",
-        "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
-        "owner": {
-          "login": "bethington",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/5455441?v=4",
-          "url": "https://github.com/bethington"
-        },
-        "stars": 6379,
-        "language": "Java",
-        "delta": 84,
-        "days": 7,
-        "perDay": 12,
-        "buckets": [
-          "binary"
-        ]
-      },
-      {
-        "fullName": "icsharpcode/ILSpy",
-        "name": "ILSpy",
-        "url": "https://github.com/icsharpcode/ILSpy",
-        "description": ".NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!",
-        "owner": {
-          "login": "icsharpcode",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/343434?v=4",
-          "url": "https://github.com/icsharpcode"
-        },
-        "stars": 27190,
-        "language": "C#",
-        "delta": 80,
-        "days": 7,
-        "perDay": 11.4,
+        "perDay": 13.6,
         "buckets": [
           "binary"
         ]
@@ -6650,11 +6577,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/6233056?v=4",
           "url": "https://github.com/wireshark"
         },
-        "stars": 10331,
+        "stars": 10351,
         "language": "C",
-        "delta": 77,
+        "delta": 91,
         "days": 7,
-        "perDay": 11,
+        "perDay": 13,
         "buckets": [
           "protocol"
         ]
@@ -6669,11 +6596,88 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/249780833?v=4",
           "url": "https://github.com/dalroot"
         },
-        "stars": 454,
+        "stars": 473,
         "language": "Go",
-        "delta": 75,
+        "delta": 90,
         "days": 7,
-        "perDay": 10.7,
+        "perDay": 12.9,
+        "buckets": [
+          "binary"
+        ]
+      },
+      {
+        "fullName": "angusdevgo/Seep-Reverse-Lab",
+        "name": "Seep-Reverse-Lab",
+        "url": "https://github.com/angusdevgo/Seep-Reverse-Lab",
+        "description": "Agent-Native multi-platform reverse engineering and CWE-602 client-side authorization audit workbench.",
+        "owner": {
+          "login": "angusdevgo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/89133686?v=4",
+          "url": "https://github.com/angusdevgo"
+        },
+        "stars": 2349,
+        "language": "Lua",
+        "delta": 84,
+        "days": 7,
+        "perDay": 12,
+        "buckets": [
+          "binary"
+        ]
+      },
+      {
+        "fullName": "MobSF/Mobile-Security-Framework-MobSF",
+        "name": "Mobile-Security-Framework-MobSF",
+        "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+        "description": "Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.",
+        "owner": {
+          "login": "MobSF",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/25052637?v=4",
+          "url": "https://github.com/MobSF"
+        },
+        "stars": 22371,
+        "language": "Python",
+        "delta": 84,
+        "days": 7,
+        "perDay": 12,
+        "buckets": [
+          "binary"
+        ]
+      },
+      {
+        "fullName": "iBotPeaches/Apktool",
+        "name": "Apktool",
+        "url": "https://github.com/iBotPeaches/Apktool",
+        "description": "A tool for reverse engineering Android apk files",
+        "owner": {
+          "login": "iBotPeaches",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/611784?v=4",
+          "url": "https://github.com/iBotPeaches"
+        },
+        "stars": 27400,
+        "language": "Java",
+        "delta": 82,
+        "days": 7,
+        "perDay": 11.7,
+        "buckets": [
+          "binary",
+          "protocol"
+        ]
+      },
+      {
+        "fullName": "icsharpcode/ILSpy",
+        "name": "ILSpy",
+        "url": "https://github.com/icsharpcode/ILSpy",
+        "description": ".NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!",
+        "owner": {
+          "login": "icsharpcode",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/343434?v=4",
+          "url": "https://github.com/icsharpcode"
+        },
+        "stars": 27198,
+        "language": "C#",
+        "delta": 80,
+        "days": 7,
+        "perDay": 11.4,
         "buckets": [
           "binary"
         ]
@@ -6690,70 +6694,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/60815510?v=4",
           "url": "https://github.com/JuneYaooo"
         },
-        "stars": 13830,
+        "stars": 14095,
         "language": "Python",
-        "delta": 285,
+        "delta": 265,
         "days": 1,
-        "perDay": 285,
-        "buckets": [
-          "binary"
-        ]
-      },
-      {
-        "fullName": "kofimehta06/capture-one-23",
-        "name": "capture-one-23",
-        "url": "https://github.com/kofimehta06/capture-one-23",
-        "description": "Capture One 23 for Windows 10/11. Edits RAW photos with precise color, exposure and layer adjustments, tethers your camera for instant review and exports finished images for client delivery or print.",
-        "owner": {
-          "login": "kofimehta06",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/359924671?v=4",
-          "url": "https://github.com/kofimehta06"
-        },
-        "stars": 321,
-        "language": "Other",
-        "delta": 127,
-        "days": 1,
-        "perDay": 127,
-        "buckets": [
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "qybaihe/bla",
-        "name": "bla",
-        "url": "https://github.com/qybaihe/bla",
-        "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-        "owner": {
-          "login": "qybaihe",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/137127051?v=4",
-          "url": "https://github.com/qybaihe"
-        },
-        "stars": 7036,
-        "language": "TypeScript",
-        "delta": 101,
-        "days": 1,
-        "perDay": 101,
-        "buckets": [
-          "binary",
-          "protocol",
-          "discovery"
-        ]
-      },
-      {
-        "fullName": "NationalSecurityAgency/ghidra",
-        "name": "ghidra",
-        "url": "https://github.com/NationalSecurityAgency/ghidra",
-        "description": "Ghidra is a software reverse engineering (SRE) framework",
-        "owner": {
-          "login": "NationalSecurityAgency",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/11298292?v=4",
-          "url": "https://github.com/NationalSecurityAgency"
-        },
-        "stars": 101481,
-        "language": "Java",
-        "delta": 85,
-        "days": 1,
-        "perDay": 85,
+        "perDay": 265,
         "buckets": [
           "binary"
         ]
@@ -6768,52 +6713,92 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/196724947?v=4",
           "url": "https://github.com/Jakeschincariol"
         },
-        "stars": 10779,
+        "stars": 10863,
         "language": "Python",
-        "delta": 75,
+        "delta": 84,
         "days": 1,
-        "perDay": 75,
+        "perDay": 84,
         "buckets": [
           "binary",
           "protocol"
         ]
       },
       {
-        "fullName": "wireshark/wireshark",
-        "name": "wireshark",
-        "url": "https://github.com/wireshark/wireshark",
-        "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. You're welcome to submit pull requests there.",
+        "fullName": "NationalSecurityAgency/ghidra",
+        "name": "ghidra",
+        "url": "https://github.com/NationalSecurityAgency/ghidra",
+        "description": "Ghidra is a software reverse engineering (SRE) framework",
         "owner": {
-          "login": "wireshark",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/6233056?v=4",
-          "url": "https://github.com/wireshark"
+          "login": "NationalSecurityAgency",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/11298292?v=4",
+          "url": "https://github.com/NationalSecurityAgency"
         },
-        "stars": 10331,
-        "language": "C",
-        "delta": 43,
+        "stars": 101552,
+        "language": "Java",
+        "delta": 71,
         "days": 1,
-        "perDay": 43,
+        "perDay": 71,
         "buckets": [
-          "protocol"
+          "binary"
         ]
       },
       {
-        "fullName": "frida/frida",
-        "name": "frida",
-        "url": "https://github.com/frida/frida",
-        "description": "Main repo for hosting release binaries",
+        "fullName": "qybaihe/bla",
+        "name": "bla",
+        "url": "https://github.com/qybaihe/bla",
+        "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
         "owner": {
-          "login": "frida",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/4073090?v=4",
-          "url": "https://github.com/frida"
+          "login": "qybaihe",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/137127051?v=4",
+          "url": "https://github.com/qybaihe"
         },
-        "stars": 23035,
-        "language": "Meson",
-        "delta": 42,
+        "stars": 7097,
+        "language": "TypeScript",
+        "delta": 61,
         "days": 1,
-        "perDay": 42,
+        "perDay": 61,
+        "buckets": [
+          "binary",
+          "protocol",
+          "discovery"
+        ]
+      },
+      {
+        "fullName": "LunarXuan/image-prompt-reverse",
+        "name": "image-prompt-reverse",
+        "url": "https://github.com/LunarXuan/image-prompt-reverse",
+        "description": "高还原度图片反推提示词 Skill（整图复现 / 画风迁移 / 构图复用 / 成图修词）| High-fidelity AI image-to-prompt reverse-engineering Agent Skill.",
+        "owner": {
+          "login": "LunarXuan",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/297039733?v=4",
+          "url": "https://github.com/LunarXuan"
+        },
+        "stars": 1182,
+        "language": "Other",
+        "delta": 44,
+        "days": 1,
+        "perDay": 44,
         "buckets": [
           "binary"
+        ]
+      },
+      {
+        "fullName": "matthart1983/netwatch",
+        "name": "netwatch",
+        "url": "https://github.com/matthart1983/netwatch",
+        "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
+        "owner": {
+          "login": "matthart1983",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/13101478?v=4",
+          "url": "https://github.com/matthart1983"
+        },
+        "stars": 3863,
+        "language": "Rust",
+        "delta": 32,
+        "days": 1,
+        "perDay": 32,
+        "buckets": [
+          "protocol"
         ]
       },
       {
@@ -6826,127 +6811,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/147215175?v=4",
           "url": "https://github.com/zhaoxuya520"
         },
-        "stars": 45324,
+        "stars": 45354,
         "language": "PowerShell",
-        "delta": 40,
+        "delta": 30,
         "days": 1,
-        "perDay": 40,
-        "buckets": [
-          "binary"
-        ]
-      },
-      {
-        "fullName": "splashxmoon/friday-code",
-        "name": "friday-code",
-        "url": "https://github.com/splashxmoon/friday-code",
-        "description": "One app for all your coding agents: Claude Code, Codex, Cursor and 15 more, on the subscriptions you already pay for. Run them side by side, or let them split a job and review each other's work. Free, open source.",
-        "owner": {
-          "login": "splashxmoon",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/89994154?v=4",
-          "url": "https://github.com/splashxmoon"
-        },
-        "stars": 127,
-        "language": "TypeScript",
-        "delta": 32,
-        "days": 1,
-        "perDay": 32,
-        "buckets": [
-          "binary",
-          "discovery"
-        ]
-      },
-      {
-        "fullName": "8damon/Blackbird",
-        "name": "Blackbird",
-        "url": "https://github.com/8damon/Blackbird",
-        "description": "Real-Time Malware Analysis Platform (RTMAP) combining Hypervisor capabilities with EDR detections",
-        "owner": {
-          "login": "8damon",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/178704185?v=4",
-          "url": "https://github.com/8damon"
-        },
-        "stars": 90,
-        "language": "C++",
-        "delta": 31,
-        "days": 1,
-        "perDay": 31,
-        "buckets": [
-          "binary"
-        ]
-      },
-      {
-        "fullName": "topjohnwu/Magisk",
-        "name": "Magisk",
-        "url": "https://github.com/topjohnwu/Magisk",
-        "description": "The Magic Mask for Android",
-        "owner": {
-          "login": "topjohnwu",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/7337301?v=4",
-          "url": "https://github.com/topjohnwu"
-        },
-        "stars": 64353,
-        "language": "Kotlin",
-        "delta": 31,
-        "days": 1,
-        "perDay": 31,
-        "buckets": [
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "skylot/jadx",
-        "name": "jadx",
-        "url": "https://github.com/skylot/jadx",
-        "description": "Dex to Java decompiler",
-        "owner": {
-          "login": "skylot",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/118523?v=4",
-          "url": "https://github.com/skylot"
-        },
-        "stars": 52051,
-        "language": "Java",
-        "delta": 27,
-        "days": 1,
-        "perDay": 27,
-        "buckets": [
-          "binary",
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "7wp81x/NRSuite-Android",
-        "name": "NRSuite-Android",
-        "url": "https://github.com/7wp81x/NRSuite-Android",
-        "description": "Turns an Android phone and supported ESP32 board into a portable, no-root wireless security research toolkit.",
-        "owner": {
-          "login": "7wp81x",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/57308381?v=4",
-          "url": "https://github.com/7wp81x"
-        },
-        "stars": 246,
-        "language": "Kotlin",
-        "delta": 27,
-        "days": 1,
-        "perDay": 27,
-        "buckets": [
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "ADWMC/helm-d",
-        "name": "helm-d",
-        "url": "https://github.com/ADWMC/helm-d",
-        "description": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）",
-        "owner": {
-          "login": "ADWMC",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/168635686?v=4",
-          "url": "https://github.com/ADWMC"
-        },
-        "stars": 1546,
-        "language": "JavaScript",
-        "delta": 24,
-        "days": 1,
-        "perDay": 24,
+        "perDay": 30,
         "buckets": [
           "binary"
         ]
@@ -6961,52 +6830,148 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/100347457?v=4",
           "url": "https://github.com/GyulyVGC"
         },
-        "stars": 43344,
+        "stars": 43369,
         "language": "Rust",
-        "delta": 24,
+        "delta": 25,
         "days": 1,
-        "perDay": 24,
+        "perDay": 25,
         "buckets": [
           "protocol"
         ]
       },
       {
-        "fullName": "JingMatrix/Vector",
-        "name": "Vector",
-        "url": "https://github.com/JingMatrix/Vector",
-        "description": "Modern Xposed Framework",
+        "fullName": "angusdevgo/Seep-Reverse-Lab",
+        "name": "Seep-Reverse-Lab",
+        "url": "https://github.com/angusdevgo/Seep-Reverse-Lab",
+        "description": "Agent-Native multi-platform reverse engineering and CWE-602 client-side authorization audit workbench.",
         "owner": {
-          "login": "JingMatrix",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/24476093?v=4",
-          "url": "https://github.com/JingMatrix"
+          "login": "angusdevgo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/89133686?v=4",
+          "url": "https://github.com/angusdevgo"
         },
-        "stars": 13357,
-        "language": "Kotlin",
+        "stars": 2349,
+        "language": "Lua",
         "delta": 23,
         "days": 1,
         "perDay": 23,
         "buckets": [
+          "binary"
+        ]
+      },
+      {
+        "fullName": "skylot/jadx",
+        "name": "jadx",
+        "url": "https://github.com/skylot/jadx",
+        "description": "Dex to Java decompiler",
+        "owner": {
+          "login": "skylot",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/118523?v=4",
+          "url": "https://github.com/skylot"
+        },
+        "stars": 52073,
+        "language": "Java",
+        "delta": 22,
+        "days": 1,
+        "perDay": 22,
+        "buckets": [
+          "binary",
           "protocol"
         ]
       },
       {
-        "fullName": "hoangsvit/google-ai",
-        "name": "google-ai",
-        "url": "https://github.com/hoangsvit/google-ai",
-        "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.",
+        "fullName": "rehan-remade/universal-modder",
+        "name": "universal-modder",
+        "url": "https://github.com/rehan-remade/universal-modder",
+        "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
         "owner": {
-          "login": "hoangsvit",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/11882322?v=4",
-          "url": "https://github.com/hoangsvit"
+          "login": "rehan-remade",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/173837546?v=4",
+          "url": "https://github.com/rehan-remade"
         },
-        "stars": 622,
+        "stars": 9925,
         "language": "Python",
+        "delta": 22,
+        "days": 1,
+        "perDay": 22,
+        "buckets": [
+          "binary"
+        ]
+      },
+      {
+        "fullName": "Yhoanes/antigravity-android",
+        "name": "antigravity-android",
+        "url": "https://github.com/Yhoanes/antigravity-android",
+        "description": "Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Reverse-Engineering APK (Bionic/Rust agy-box, Ghidra 12.1.4, Live Voice & Smart Marketplace)",
+        "owner": {
+          "login": "Yhoanes",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/142276315?v=4",
+          "url": "https://github.com/Yhoanes"
+        },
+        "stars": 46,
+        "language": "JavaScript",
+        "delta": 21,
+        "days": 1,
+        "perDay": 21,
+        "buckets": [
+          "binary",
+          "discovery"
+        ]
+      },
+      {
+        "fullName": "wireshark/wireshark",
+        "name": "wireshark",
+        "url": "https://github.com/wireshark/wireshark",
+        "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. You're welcome to submit pull requests there.",
+        "owner": {
+          "login": "wireshark",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6233056?v=4",
+          "url": "https://github.com/wireshark"
+        },
+        "stars": 10351,
+        "language": "C",
+        "delta": 20,
+        "days": 1,
+        "perDay": 20,
+        "buckets": [
+          "protocol"
+        ]
+      },
+      {
+        "fullName": "dalroot/antigravity-cleaner",
+        "name": "antigravity-cleaner",
+        "url": "https://github.com/dalroot/antigravity-cleaner",
+        "description": "⚡ The Best 1-Click Fixer for Google Antigravity: Bypass Region Lock & Sanctions. Remove region restrictions & Error 403 'Not Eligible' across Ubuntu, Windows & macOS.",
+        "owner": {
+          "login": "dalroot",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/249780833?v=4",
+          "url": "https://github.com/dalroot"
+        },
+        "stars": 473,
+        "language": "Go",
         "delta": 19,
         "days": 1,
         "perDay": 19,
         "buckets": [
-          "binary",
-          "discovery"
+          "binary"
+        ]
+      },
+      {
+        "fullName": "topjohnwu/Magisk",
+        "name": "Magisk",
+        "url": "https://github.com/topjohnwu/Magisk",
+        "description": "The Magic Mask for Android",
+        "owner": {
+          "login": "topjohnwu",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7337301?v=4",
+          "url": "https://github.com/topjohnwu"
+        },
+        "stars": 64372,
+        "language": "Kotlin",
+        "delta": 19,
+        "days": 1,
+        "perDay": 19,
+        "buckets": [
+          "protocol"
         ]
       },
       {
@@ -7019,51 +6984,89 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/244082002?v=4",
           "url": "https://github.com/dansugc"
         },
-        "stars": 1191,
+        "stars": 1207,
         "language": "TypeScript",
-        "delta": 19,
+        "delta": 16,
         "days": 1,
-        "perDay": 19,
+        "perDay": 16,
         "buckets": [
           "binary"
         ]
       },
       {
-        "fullName": "mitmproxy/mitmproxy",
-        "name": "mitmproxy",
-        "url": "https://github.com/mitmproxy/mitmproxy",
-        "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+        "fullName": "frknkrc44/HMA-OSS",
+        "name": "HMA-OSS",
+        "url": "https://github.com/frknkrc44/HMA-OSS",
+        "description": "A Zygisk module to hide your app list, settings, package installers and more. It is a fork of Hide My Applist project, but LSPosed dependency is replaced with Zygisk.",
         "owner": {
-          "login": "mitmproxy",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/4652787?v=4",
-          "url": "https://github.com/mitmproxy"
+          "login": "frknkrc44",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/45714956?v=4",
+          "url": "https://github.com/frknkrc44"
         },
-        "stars": 47228,
-        "language": "Python",
-        "delta": 19,
+        "stars": 4323,
+        "language": "Kotlin",
+        "delta": 15,
         "days": 1,
-        "perDay": 19,
+        "perDay": 15,
         "buckets": [
           "protocol"
         ]
       },
       {
-        "fullName": "ps-lo/InfoSec-and-Tech-Black-Friday",
-        "name": "InfoSec-and-Tech-Black-Friday",
-        "url": "https://github.com/ps-lo/InfoSec-and-Tech-Black-Friday",
-        "description": "InfoSec, cybersecurity training, and homelab Black Friday & Cyber Monday deals 2026, verified, no affiliate links.",
+        "fullName": "ADWMC/helm-d",
+        "name": "helm-d",
+        "url": "https://github.com/ADWMC/helm-d",
+        "description": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）",
         "owner": {
-          "login": "ps-lo",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/36119534?v=4",
-          "url": "https://github.com/ps-lo"
+          "login": "ADWMC",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/168635686?v=4",
+          "url": "https://github.com/ADWMC"
         },
-        "stars": 64,
-        "language": "Python",
-        "delta": 18,
+        "stars": 1559,
+        "language": "JavaScript",
+        "delta": 13,
         "days": 1,
-        "perDay": 18,
+        "perDay": 13,
         "buckets": [
           "binary"
+        ]
+      },
+      {
+        "fullName": "LSPosed/LSPosed",
+        "name": "LSPosed",
+        "url": "https://github.com/LSPosed/LSPosed",
+        "description": "LSPosed Framework",
+        "owner": {
+          "login": "LSPosed",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/75879071?v=4",
+          "url": "https://github.com/LSPosed"
+        },
+        "stars": 25691,
+        "language": "Java",
+        "delta": 13,
+        "days": 1,
+        "perDay": 13,
+        "buckets": [
+          "protocol"
+        ]
+      },
+      {
+        "fullName": "7723mod/NPatch",
+        "name": "NPatch",
+        "url": "https://github.com/7723mod/NPatch",
+        "description": "NPatch是一个复刻自LSPatch，以LSPosed为基础的免root的Xposed框架",
+        "owner": {
+          "login": "7723mod",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/226321246?v=4",
+          "url": "https://github.com/7723mod"
+        },
+        "stars": 2880,
+        "language": "Kotlin",
+        "delta": 13,
+        "days": 1,
+        "perDay": 13,
+        "buckets": [
+          "protocol"
         ]
       }
     ],
@@ -7078,26 +7081,9 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/75879071?v=4",
           "url": "https://github.com/LSPosed"
         },
-        "stars": 3285,
+        "stars": 3296,
         "language": "Kotlin",
         "createdAt": "2026-07-29T05:04:25Z",
-        "buckets": [
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "fankes/TSBattery",
-        "name": "TSBattery",
-        "url": "https://github.com/fankes/TSBattery",
-        "description": "A new way to save your battery avoid cancer apps hacker it.",
-        "owner": {
-          "login": "fankes",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/37344460?v=4",
-          "url": "https://github.com/fankes"
-        },
-        "stars": 1230,
-        "language": "Kotlin",
-        "createdAt": "2021-09-03T20:26:03Z",
         "buckets": [
           "protocol"
         ]
@@ -7112,7 +7098,7 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/45413729?v=4",
           "url": "https://github.com/aixisstudio"
         },
-        "stars": 845,
+        "stars": 849,
         "language": "Python",
         "createdAt": "2026-10-01T15:47:55Z",
         "buckets": [
@@ -7120,37 +7106,54 @@
         ]
       },
       {
-        "fullName": "KitsunePie/AppErrorsTracking",
-        "name": "AppErrorsTracking",
-        "url": "https://github.com/KitsunePie/AppErrorsTracking",
-        "description": "Track app errors in the system.",
+        "fullName": "Sh0ckFR/Universal-Dear-ImGui-Hook",
+        "name": "Universal-Dear-ImGui-Hook",
+        "url": "https://github.com/Sh0ckFR/Universal-Dear-ImGui-Hook",
+        "description": "Universal Dear ImGui overlay for Direct3D 9-12, Vulkan and OpenGL, on Windows and Linux (X11, Wayland, Steam Deck, Proton). Lets an AI assistant such as Claude see and play the game through MCP, inspect its memory and code, and browse Unity and Unreal Engine objects, with an in-game chat with Claude.",
         "owner": {
-          "login": "KitsunePie",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/80496274?v=4",
-          "url": "https://github.com/KitsunePie"
+          "login": "Sh0ckFR",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/10033649?v=4",
+          "url": "https://github.com/Sh0ckFR"
         },
-        "stars": 740,
-        "language": "Kotlin",
-        "createdAt": "2022-05-06T17:25:03Z",
+        "stars": 507,
+        "language": "C++",
+        "createdAt": "2020-01-13T23:07:07Z",
         "buckets": [
-          "protocol"
+          "binary"
         ]
       },
       {
-        "fullName": "fankes/MIUINativeNotifyIcon",
-        "name": "MIUINativeNotifyIcon",
-        "url": "https://github.com/fankes/MIUINativeNotifyIcon",
-        "description": "Fix the stock notification bar icon function abandoned by the HyperOS/MIUI development team.",
+        "fullName": "erkamyaman/rea-games",
+        "name": "rea-games",
+        "url": "https://github.com/erkamyaman/rea-games",
+        "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
         "owner": {
-          "login": "fankes",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/37344460?v=4",
-          "url": "https://github.com/fankes"
+          "login": "erkamyaman",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
+          "url": "https://github.com/erkamyaman"
         },
-        "stars": 572,
-        "language": "Kotlin",
-        "createdAt": "2022-01-24T03:06:40Z",
+        "stars": 440,
+        "language": "JavaScript",
+        "createdAt": "2026-11-25T06:44:20Z",
         "buckets": [
-          "protocol"
+          "binary"
+        ]
+      },
+      {
+        "fullName": "sowmiksudo/GenVirus",
+        "name": "GenVirus",
+        "url": "https://github.com/sowmiksudo/GenVirus",
+        "description": "Dual-Mode Purple-Team & Malware Reverse-Engineering Arsenal — Safely Forge Benign Detection Specimens, Peel 6+ Obfuscation Layers Statically, Auto-Export YARA Rules & Crack Live Specimens.",
+        "owner": {
+          "login": "sowmiksudo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/69670910?v=4",
+          "url": "https://github.com/sowmiksudo"
+        },
+        "stars": 349,
+        "language": "Shell",
+        "createdAt": "2021-01-20T07:31:24Z",
+        "buckets": [
+          "binary"
         ]
       },
       {
@@ -7163,26 +7166,9 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/307408987?v=4",
           "url": "https://github.com/Inverx"
         },
-        "stars": 330,
+        "stars": 333,
         "language": "Python",
         "createdAt": "2026-08-26T08:54:28Z",
-        "buckets": [
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "kofimehta06/capture-one-23",
-        "name": "capture-one-23",
-        "url": "https://github.com/kofimehta06/capture-one-23",
-        "description": "Capture One 23 for Windows 10/11. Edits RAW photos with precise color, exposure and layer adjustments, tethers your camera for instant review and exports finished images for client delivery or print.",
-        "owner": {
-          "login": "kofimehta06",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/359924671?v=4",
-          "url": "https://github.com/kofimehta06"
-        },
-        "stars": 321,
-        "language": "Other",
-        "createdAt": "2026-11-24T11:32:14Z",
         "buckets": [
           "protocol"
         ]
@@ -7197,7 +7183,7 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/108618469?v=4",
           "url": "https://github.com/Minglink"
         },
-        "stars": 314,
+        "stars": 316,
         "language": "Python",
         "createdAt": "2026-11-01T05:35:30Z",
         "buckets": [
@@ -7206,36 +7192,21 @@
         ]
       },
       {
-        "fullName": "fankes/ColorOSNotifyIcon",
-        "name": "ColorOSNotifyIcon",
-        "url": "https://github.com/fankes/ColorOSNotifyIcon",
-        "description": "Optimize notification icons for ColorOS and adapt to stock notification icon specifications.",
+        "fullName": "duwqijlk/browser-capture",
+        "name": "browser-capture",
+        "url": "https://github.com/duwqijlk/browser-capture",
+        "description": "Zero-dependency browser CDP + stealth Hook capture & reverse-engineering AI Skill / CLI for BitBrowser, AdsPower, and Chrome/VisibleV8",
         "owner": {
-          "login": "fankes",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/37344460?v=4",
-          "url": "https://github.com/fankes"
+          "login": "duwqijlk",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/126966774?v=4",
+          "url": "https://github.com/duwqijlk"
         },
-        "stars": 307,
-        "language": "Kotlin",
-        "createdAt": "2022-02-27T15:42:29Z",
+        "stars": 200,
+        "language": "JavaScript",
+        "createdAt": "2026-11-23T08:19:43Z",
         "buckets": [
-          "protocol"
-        ]
-      },
-      {
-        "fullName": "spacestate1/albw-native",
-        "name": "albw-native",
-        "url": "https://github.com/spacestate1/albw-native",
-        "description": "Native Linux port of A Link Between Worlds built from decompiled code (bring your own ROM; no game data included)",
-        "owner": {
-          "login": "spacestate1",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/7908850?v=4",
-          "url": "https://github.com/spacestate1"
-        },
-        "stars": 203,
-        "language": "C",
-        "createdAt": "2026-11-19T03:43:34Z",
-        "buckets": [
+          "binary",
+          "protocol",
           "discovery"
         ]
       },
@@ -7257,25 +7228,6 @@
         ]
       },
       {
-        "fullName": "duwqijlk/browser-capture",
-        "name": "browser-capture",
-        "url": "https://github.com/duwqijlk/browser-capture",
-        "description": "Zero-dependency browser CDP + stealth Hook capture & reverse-engineering AI Skill / CLI for BitBrowser, AdsPower, and Chrome/VisibleV8",
-        "owner": {
-          "login": "duwqijlk",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/126966774?v=4",
-          "url": "https://github.com/duwqijlk"
-        },
-        "stars": 199,
-        "language": "JavaScript",
-        "createdAt": "2026-11-23T08:19:43Z",
-        "buckets": [
-          "binary",
-          "protocol",
-          "discovery"
-        ]
-      },
-      {
         "fullName": "benjiyaya/ComfyUI-ReaVideoBreakdown",
         "name": "ComfyUI-ReaVideoBreakdown",
         "url": "https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown",
@@ -7285,10 +7237,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/162032034?v=4",
           "url": "https://github.com/benjiyaya"
         },
-        "stars": 164,
+        "stars": 171,
         "language": "Python",
         "createdAt": "2026-11-22T11:24:02Z",
         "buckets": [
+          "binary",
           "discovery"
         ]
       },
@@ -7302,7 +7255,7 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/35565716?v=4",
           "url": "https://github.com/iniwex5"
         },
-        "stars": 137,
+        "stars": 139,
         "language": "Java",
         "createdAt": "2026-11-23T23:58:59Z",
         "buckets": [
@@ -7319,7 +7272,7 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/89994154?v=4",
           "url": "https://github.com/splashxmoon"
         },
-        "stars": 127,
+        "stars": 132,
         "language": "TypeScript",
         "createdAt": "2026-10-26T04:31:26Z",
         "buckets": [
@@ -7354,7 +7307,7 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/183242690?v=4",
           "url": "https://github.com/lqvp"
         },
-        "stars": 107,
+        "stars": 111,
         "language": "JavaScript",
         "createdAt": "2026-11-18T18:05:17Z",
         "buckets": [
@@ -7441,7 +7394,7 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/36119534?v=4",
           "url": "https://github.com/ps-lo"
         },
-        "stars": 64,
+        "stars": 73,
         "language": "Python",
         "createdAt": "2025-11-23T11:45:53Z",
         "buckets": [
@@ -7449,18 +7402,35 @@
         ]
       },
       {
-        "fullName": "fankes/Sumi",
-        "name": "Sumi",
-        "url": "https://github.com/fankes/Sumi",
-        "description": "Provide standard monochrome notification icons for non-standard Android systems.",
+        "fullName": "Xposed-Modules-Repo/io.github.re_televip.televip",
+        "name": "io.github.re_televip.televip",
+        "url": "https://github.com/Xposed-Modules-Repo/io.github.re_televip.televip",
+        "description": "Re: TeleVIP",
         "owner": {
-          "login": "fankes",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/37344460?v=4",
-          "url": "https://github.com/fankes"
+          "login": "Xposed-Modules-Repo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/78217009?v=4",
+          "url": "https://github.com/Xposed-Modules-Repo"
         },
-        "stars": 63,
+        "stars": 51,
         "language": "Other",
-        "createdAt": "2026-10-27T10:35:57Z",
+        "createdAt": "2026-10-02T23:22:48Z",
+        "buckets": [
+          "protocol"
+        ]
+      },
+      {
+        "fullName": "Hoerire/Free",
+        "name": "Free",
+        "url": "https://github.com/Hoerire/Free",
+        "description": "把魅族 Flyme 的小窗交互搬到 ColorOS：底角扇形菜单、自由浮窗、通知小窗、侧边栏与更多面板、系统增强、通知气泡。LSPosed 模块，主力支持 ColorOS 17（兼容 15～16）。",
+        "owner": {
+          "login": "Hoerire",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/128872549?v=4",
+          "url": "https://github.com/Hoerire"
+        },
+        "stars": 51,
+        "language": "Kotlin",
+        "createdAt": "2026-11-03T00:31:30Z",
         "buckets": [
           "protocol"
         ]
@@ -7498,6 +7468,40 @@
         "buckets": [
           "protocol"
         ]
+      },
+      {
+        "fullName": "Magisk-Modules-Alt-Repo/ytrevancedinject",
+        "name": "ytrevancedinject",
+        "url": "https://github.com/Magisk-Modules-Alt-Repo/ytrevancedinject",
+        "description": "YouTube ReVanced package by HuskyDG",
+        "owner": {
+          "login": "Magisk-Modules-Alt-Repo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/69982348?v=4",
+          "url": "https://github.com/Magisk-Modules-Alt-Repo"
+        },
+        "stars": 50,
+        "language": "Shell",
+        "createdAt": "2023-01-08T05:28:07Z",
+        "buckets": [
+          "protocol"
+        ]
+      },
+      {
+        "fullName": "scarletkc/dsh-no-telemetry",
+        "name": "dsh-no-telemetry",
+        "url": "https://github.com/scarletkc/dsh-no-telemetry",
+        "description": "Turn off DeepSeek Harness telemetry and session-log uploads, strip identity headers - with a sandboxed packet-capture verify script.",
+        "owner": {
+          "login": "scarletkc",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/50803289?v=4",
+          "url": "https://github.com/scarletkc"
+        },
+        "stars": 48,
+        "language": "JavaScript",
+        "createdAt": "2026-11-26T00:53:37Z",
+        "buckets": [
+          "discovery"
+        ]
       }
     ],
     "surges": [
@@ -7511,11 +7515,11 @@
           "avatarUrl": "https://avatars.githubusercontent.com/u/60815510?v=4",
           "url": "https://github.com/JuneYaooo"
         },
-        "stars": 13830,
+        "stars": 14095,
         "language": "Python",
-        "delta": 2614,
+        "delta": 2561,
         "days": 7,
-        "perDay": 373.4,
+        "perDay": 365.9,
         "buckets": [
           "binary"
         ]
